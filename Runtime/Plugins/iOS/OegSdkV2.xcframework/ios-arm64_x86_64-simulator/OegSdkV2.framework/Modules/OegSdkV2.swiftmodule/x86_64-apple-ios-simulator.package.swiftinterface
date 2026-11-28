@@ -574,11 +574,7 @@ public enum ApiEndpoints {
   public enum Auth {
     public static let v2Login: Swift::String
     public static let v2LoginSNS: Swift::String
-    public static let login: Swift::String
     public static let register: Swift::String
-    public static let playNow: Swift::String
-    public static let playNow2: Swift::String
-    public static let socialLogin: Swift::String
     public static let merge: Swift::String
     public static let mergeSocial: Swift::String
     public static let linkIdPass: Swift::String
@@ -590,23 +586,18 @@ public enum ApiEndpoints {
     public static let changePassword: Swift::String
     public static let verifyEmailStatus: Swift::String
     public static let requestEmailOtp: Swift::String
-    public static let requestPhoneOtp: Swift::String
-    public static let verifyOtp: Swift::String
     public static let v2RequestPhoneOtp: Swift::String
     public static let v2VerifyPhoneOtp: Swift::String
     public static let v2GameRole: Swift::String
   }
   public enum Payment {
     public static let verifyPurchase: Swift::String
-    public static let productInfo: Swift::String
-    public static let staticsLevel: Swift::String
   }
   public enum Push {
     public static let registerToken: Swift::String
     public static let deactivateToken: Swift::String
   }
   public enum App {
-    public static let config: Swift::String
     public static let v2Config: Swift::String
   }
   public enum Method {

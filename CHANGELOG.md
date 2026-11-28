@@ -2,6 +2,21 @@
 
 All notable changes to this package are documented here.
 
+## [1.0.2] - 2026-11-28
+
+Ships the native Android SDK **1.5.5** and iOS SDK **1.5.7**. No C# API changes.
+
+### Fixed — maintenance
+- **Android:** when maintenance starts while a player is signing in, the game's own activity is no
+  longer destroyed. The kick-out used to clear the whole task, so a game that exits its process
+  when its main activity is destroyed vanished right after sign-in instead of showing the
+  maintenance popup.
+- **Android:** a kick-out that arrives while the SDK login screen is already open now shows the
+  maintenance popup (it was ignored), and the SDK login screen follows the game's orientation
+  instead of turning portrait over a landscape game.
+- **Android and iOS:** the guest "link account" prompt no longer covers the maintenance popup.
+  Maintenance takes priority, as it already did after a normal login.
+
 ## [1.0.1] - 2026-11-06
 
 Ships the native Android SDK **1.5.4** and iOS SDK **1.5.6**. No C# API changes.

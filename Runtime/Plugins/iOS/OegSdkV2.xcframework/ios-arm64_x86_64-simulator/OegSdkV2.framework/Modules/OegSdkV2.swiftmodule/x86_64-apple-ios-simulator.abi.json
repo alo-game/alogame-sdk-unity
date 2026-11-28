@@ -19609,54 +19609,6 @@
               },
               {
                 "kind": "Var",
-                "name": "login",
-                "printedName": "login",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "String",
-                    "printedName": "Swift.String",
-                    "usr": "s:SS"
-                  }
-                ],
-                "declKind": "Var",
-                "usr": "s:8OegSdkV212ApiEndpointsO4AuthO5loginSSvpZ",
-                "mangledName": "$s8OegSdkV212ApiEndpointsO4AuthO5loginSSvpZ",
-                "moduleName": "OegSdkV2",
-                "static": true,
-                "declAttributes": [
-                  "HasInitialValue",
-                  "HasStorage",
-                  "AccessControl",
-                  "RawDocComment"
-                ],
-                "isLet": true,
-                "hasStorage": true,
-                "accessors": [
-                  {
-                    "kind": "Accessor",
-                    "name": "Get",
-                    "printedName": "Get()",
-                    "children": [
-                      {
-                        "kind": "TypeNominal",
-                        "name": "String",
-                        "printedName": "Swift.String",
-                        "usr": "s:SS"
-                      }
-                    ],
-                    "declKind": "Accessor",
-                    "usr": "s:8OegSdkV212ApiEndpointsO4AuthO5loginSSvgZ",
-                    "mangledName": "$s8OegSdkV212ApiEndpointsO4AuthO5loginSSvgZ",
-                    "moduleName": "OegSdkV2",
-                    "static": true,
-                    "implicit": true,
-                    "accessorKind": "get"
-                  }
-                ]
-              },
-              {
-                "kind": "Var",
                 "name": "register",
                 "printedName": "register",
                 "children": [
@@ -19675,7 +19627,8 @@
                 "declAttributes": [
                   "HasInitialValue",
                   "HasStorage",
-                  "AccessControl"
+                  "AccessControl",
+                  "RawDocComment"
                 ],
                 "isLet": true,
                 "hasStorage": true,
@@ -19704,147 +19657,6 @@
               },
               {
                 "kind": "Var",
-                "name": "playNow",
-                "printedName": "playNow",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "String",
-                    "printedName": "Swift.String",
-                    "usr": "s:SS"
-                  }
-                ],
-                "declKind": "Var",
-                "usr": "s:8OegSdkV212ApiEndpointsO4AuthO7playNowSSvpZ",
-                "mangledName": "$s8OegSdkV212ApiEndpointsO4AuthO7playNowSSvpZ",
-                "moduleName": "OegSdkV2",
-                "static": true,
-                "declAttributes": [
-                  "HasInitialValue",
-                  "HasStorage",
-                  "AccessControl"
-                ],
-                "isLet": true,
-                "hasStorage": true,
-                "accessors": [
-                  {
-                    "kind": "Accessor",
-                    "name": "Get",
-                    "printedName": "Get()",
-                    "children": [
-                      {
-                        "kind": "TypeNominal",
-                        "name": "String",
-                        "printedName": "Swift.String",
-                        "usr": "s:SS"
-                      }
-                    ],
-                    "declKind": "Accessor",
-                    "usr": "s:8OegSdkV212ApiEndpointsO4AuthO7playNowSSvgZ",
-                    "mangledName": "$s8OegSdkV212ApiEndpointsO4AuthO7playNowSSvgZ",
-                    "moduleName": "OegSdkV2",
-                    "static": true,
-                    "implicit": true,
-                    "accessorKind": "get"
-                  }
-                ]
-              },
-              {
-                "kind": "Var",
-                "name": "playNow2",
-                "printedName": "playNow2",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "String",
-                    "printedName": "Swift.String",
-                    "usr": "s:SS"
-                  }
-                ],
-                "declKind": "Var",
-                "usr": "s:8OegSdkV212ApiEndpointsO4AuthO8playNow2SSvpZ",
-                "mangledName": "$s8OegSdkV212ApiEndpointsO4AuthO8playNow2SSvpZ",
-                "moduleName": "OegSdkV2",
-                "static": true,
-                "declAttributes": [
-                  "HasInitialValue",
-                  "HasStorage",
-                  "AccessControl"
-                ],
-                "isLet": true,
-                "hasStorage": true,
-                "accessors": [
-                  {
-                    "kind": "Accessor",
-                    "name": "Get",
-                    "printedName": "Get()",
-                    "children": [
-                      {
-                        "kind": "TypeNominal",
-                        "name": "String",
-                        "printedName": "Swift.String",
-                        "usr": "s:SS"
-                      }
-                    ],
-                    "declKind": "Accessor",
-                    "usr": "s:8OegSdkV212ApiEndpointsO4AuthO8playNow2SSvgZ",
-                    "mangledName": "$s8OegSdkV212ApiEndpointsO4AuthO8playNow2SSvgZ",
-                    "moduleName": "OegSdkV2",
-                    "static": true,
-                    "implicit": true,
-                    "accessorKind": "get"
-                  }
-                ]
-              },
-              {
-                "kind": "Var",
-                "name": "socialLogin",
-                "printedName": "socialLogin",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "String",
-                    "printedName": "Swift.String",
-                    "usr": "s:SS"
-                  }
-                ],
-                "declKind": "Var",
-                "usr": "s:8OegSdkV212ApiEndpointsO4AuthO11socialLoginSSvpZ",
-                "mangledName": "$s8OegSdkV212ApiEndpointsO4AuthO11socialLoginSSvpZ",
-                "moduleName": "OegSdkV2",
-                "static": true,
-                "declAttributes": [
-                  "HasInitialValue",
-                  "HasStorage",
-                  "AccessControl"
-                ],
-                "isLet": true,
-                "hasStorage": true,
-                "accessors": [
-                  {
-                    "kind": "Accessor",
-                    "name": "Get",
-                    "printedName": "Get()",
-                    "children": [
-                      {
-                        "kind": "TypeNominal",
-                        "name": "String",
-                        "printedName": "Swift.String",
-                        "usr": "s:SS"
-                      }
-                    ],
-                    "declKind": "Accessor",
-                    "usr": "s:8OegSdkV212ApiEndpointsO4AuthO11socialLoginSSvgZ",
-                    "mangledName": "$s8OegSdkV212ApiEndpointsO4AuthO11socialLoginSSvgZ",
-                    "moduleName": "OegSdkV2",
-                    "static": true,
-                    "implicit": true,
-                    "accessorKind": "get"
-                  }
-                ]
-              },
-              {
-                "kind": "Var",
                 "name": "merge",
                 "printedName": "merge",
                 "children": [
@@ -19863,8 +19675,7 @@
                 "declAttributes": [
                   "HasInitialValue",
                   "HasStorage",
-                  "AccessControl",
-                  "RawDocComment"
+                  "AccessControl"
                 ],
                 "isLet": true,
                 "hasStorage": true,
@@ -19959,8 +19770,7 @@
                 "declAttributes": [
                   "HasInitialValue",
                   "HasStorage",
-                  "AccessControl",
-                  "RawDocComment"
+                  "AccessControl"
                 ],
                 "isLet": true,
                 "hasStorage": true,
@@ -20305,102 +20115,6 @@
               },
               {
                 "kind": "Var",
-                "name": "requestPhoneOtp",
-                "printedName": "requestPhoneOtp",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "String",
-                    "printedName": "Swift.String",
-                    "usr": "s:SS"
-                  }
-                ],
-                "declKind": "Var",
-                "usr": "s:8OegSdkV212ApiEndpointsO4UserO15requestPhoneOtpSSvpZ",
-                "mangledName": "$s8OegSdkV212ApiEndpointsO4UserO15requestPhoneOtpSSvpZ",
-                "moduleName": "OegSdkV2",
-                "static": true,
-                "declAttributes": [
-                  "HasInitialValue",
-                  "HasStorage",
-                  "AccessControl",
-                  "RawDocComment"
-                ],
-                "isLet": true,
-                "hasStorage": true,
-                "accessors": [
-                  {
-                    "kind": "Accessor",
-                    "name": "Get",
-                    "printedName": "Get()",
-                    "children": [
-                      {
-                        "kind": "TypeNominal",
-                        "name": "String",
-                        "printedName": "Swift.String",
-                        "usr": "s:SS"
-                      }
-                    ],
-                    "declKind": "Accessor",
-                    "usr": "s:8OegSdkV212ApiEndpointsO4UserO15requestPhoneOtpSSvgZ",
-                    "mangledName": "$s8OegSdkV212ApiEndpointsO4UserO15requestPhoneOtpSSvgZ",
-                    "moduleName": "OegSdkV2",
-                    "static": true,
-                    "implicit": true,
-                    "accessorKind": "get"
-                  }
-                ]
-              },
-              {
-                "kind": "Var",
-                "name": "verifyOtp",
-                "printedName": "verifyOtp",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "String",
-                    "printedName": "Swift.String",
-                    "usr": "s:SS"
-                  }
-                ],
-                "declKind": "Var",
-                "usr": "s:8OegSdkV212ApiEndpointsO4UserO9verifyOtpSSvpZ",
-                "mangledName": "$s8OegSdkV212ApiEndpointsO4UserO9verifyOtpSSvpZ",
-                "moduleName": "OegSdkV2",
-                "static": true,
-                "declAttributes": [
-                  "HasInitialValue",
-                  "HasStorage",
-                  "AccessControl",
-                  "RawDocComment"
-                ],
-                "isLet": true,
-                "hasStorage": true,
-                "accessors": [
-                  {
-                    "kind": "Accessor",
-                    "name": "Get",
-                    "printedName": "Get()",
-                    "children": [
-                      {
-                        "kind": "TypeNominal",
-                        "name": "String",
-                        "printedName": "Swift.String",
-                        "usr": "s:SS"
-                      }
-                    ],
-                    "declKind": "Accessor",
-                    "usr": "s:8OegSdkV212ApiEndpointsO4UserO9verifyOtpSSvgZ",
-                    "mangledName": "$s8OegSdkV212ApiEndpointsO4UserO9verifyOtpSSvgZ",
-                    "moduleName": "OegSdkV2",
-                    "static": true,
-                    "implicit": true,
-                    "accessorKind": "get"
-                  }
-                ]
-              },
-              {
-                "kind": "Var",
                 "name": "v2RequestPhoneOtp",
                 "printedName": "v2RequestPhoneOtp",
                 "children": [
@@ -20618,101 +20332,6 @@
                     "accessorKind": "get"
                   }
                 ]
-              },
-              {
-                "kind": "Var",
-                "name": "productInfo",
-                "printedName": "productInfo",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "String",
-                    "printedName": "Swift.String",
-                    "usr": "s:SS"
-                  }
-                ],
-                "declKind": "Var",
-                "usr": "s:8OegSdkV212ApiEndpointsO7PaymentO11productInfoSSvpZ",
-                "mangledName": "$s8OegSdkV212ApiEndpointsO7PaymentO11productInfoSSvpZ",
-                "moduleName": "OegSdkV2",
-                "static": true,
-                "declAttributes": [
-                  "HasInitialValue",
-                  "HasStorage",
-                  "AccessControl"
-                ],
-                "isLet": true,
-                "hasStorage": true,
-                "accessors": [
-                  {
-                    "kind": "Accessor",
-                    "name": "Get",
-                    "printedName": "Get()",
-                    "children": [
-                      {
-                        "kind": "TypeNominal",
-                        "name": "String",
-                        "printedName": "Swift.String",
-                        "usr": "s:SS"
-                      }
-                    ],
-                    "declKind": "Accessor",
-                    "usr": "s:8OegSdkV212ApiEndpointsO7PaymentO11productInfoSSvgZ",
-                    "mangledName": "$s8OegSdkV212ApiEndpointsO7PaymentO11productInfoSSvgZ",
-                    "moduleName": "OegSdkV2",
-                    "static": true,
-                    "implicit": true,
-                    "accessorKind": "get"
-                  }
-                ]
-              },
-              {
-                "kind": "Var",
-                "name": "staticsLevel",
-                "printedName": "staticsLevel",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "String",
-                    "printedName": "Swift.String",
-                    "usr": "s:SS"
-                  }
-                ],
-                "declKind": "Var",
-                "usr": "s:8OegSdkV212ApiEndpointsO7PaymentO12staticsLevelSSvpZ",
-                "mangledName": "$s8OegSdkV212ApiEndpointsO7PaymentO12staticsLevelSSvpZ",
-                "moduleName": "OegSdkV2",
-                "static": true,
-                "declAttributes": [
-                  "HasInitialValue",
-                  "HasStorage",
-                  "AccessControl",
-                  "RawDocComment"
-                ],
-                "isLet": true,
-                "hasStorage": true,
-                "accessors": [
-                  {
-                    "kind": "Accessor",
-                    "name": "Get",
-                    "printedName": "Get()",
-                    "children": [
-                      {
-                        "kind": "TypeNominal",
-                        "name": "String",
-                        "printedName": "Swift.String",
-                        "usr": "s:SS"
-                      }
-                    ],
-                    "declKind": "Accessor",
-                    "usr": "s:8OegSdkV212ApiEndpointsO7PaymentO12staticsLevelSSvgZ",
-                    "mangledName": "$s8OegSdkV212ApiEndpointsO7PaymentO12staticsLevelSSvgZ",
-                    "moduleName": "OegSdkV2",
-                    "static": true,
-                    "implicit": true,
-                    "accessorKind": "get"
-                  }
-                ]
               }
             ],
             "declKind": "Enum",
@@ -20872,53 +20491,6 @@
             "name": "App",
             "printedName": "App",
             "children": [
-              {
-                "kind": "Var",
-                "name": "config",
-                "printedName": "config",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "String",
-                    "printedName": "Swift.String",
-                    "usr": "s:SS"
-                  }
-                ],
-                "declKind": "Var",
-                "usr": "s:8OegSdkV212ApiEndpointsO3AppO6configSSvpZ",
-                "mangledName": "$s8OegSdkV212ApiEndpointsO3AppO6configSSvpZ",
-                "moduleName": "OegSdkV2",
-                "static": true,
-                "declAttributes": [
-                  "HasInitialValue",
-                  "HasStorage",
-                  "AccessControl"
-                ],
-                "isLet": true,
-                "hasStorage": true,
-                "accessors": [
-                  {
-                    "kind": "Accessor",
-                    "name": "Get",
-                    "printedName": "Get()",
-                    "children": [
-                      {
-                        "kind": "TypeNominal",
-                        "name": "String",
-                        "printedName": "Swift.String",
-                        "usr": "s:SS"
-                      }
-                    ],
-                    "declKind": "Accessor",
-                    "usr": "s:8OegSdkV212ApiEndpointsO3AppO6configSSvgZ",
-                    "mangledName": "$s8OegSdkV212ApiEndpointsO3AppO6configSSvgZ",
-                    "moduleName": "OegSdkV2",
-                    "static": true,
-                    "implicit": true,
-                    "accessorKind": "get"
-                  }
-                ]
-              },
               {
                 "kind": "Var",
                 "name": "v2Config",
@@ -63549,35 +63121,35 @@
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/Core\/Auth\/Data\/AuthRepositoryImpl.swift",
       "kind": "StringLiteral",
-      "offset": 26166,
+      "offset": 26173,
       "length": 9,
       "value": "\"game_id\""
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/Core\/Auth\/Data\/AuthRepositoryImpl.swift",
       "kind": "StringLiteral",
-      "offset": 26200,
+      "offset": 26207,
       "length": 11,
       "value": "\"server_id\""
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/Core\/Auth\/Data\/AuthRepositoryImpl.swift",
       "kind": "StringLiteral",
-      "offset": 26238,
+      "offset": 26245,
       "length": 13,
       "value": "\"server_name\""
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/Core\/Auth\/Data\/AuthRepositoryImpl.swift",
       "kind": "StringLiteral",
-      "offset": 26274,
+      "offset": 26281,
       "length": 9,
       "value": "\"role_id\""
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/Core\/Auth\/Data\/AuthRepositoryImpl.swift",
       "kind": "StringLiteral",
-      "offset": 26308,
+      "offset": 26315,
       "length": 11,
       "value": "\"role_name\""
     },
@@ -64438,252 +64010,189 @@
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/Core\/Common\/Network\/ApiEndpoints.swift",
       "kind": "StringLiteral",
-      "offset": 308,
+      "offset": 550,
       "length": 15,
       "value": "\"v2\/auth\/login\""
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/Core\/Common\/Network\/ApiEndpoints.swift",
       "kind": "StringLiteral",
-      "offset": 367,
+      "offset": 609,
       "length": 15,
       "value": "\"v2\/auth\/login\""
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/Core\/Common\/Network\/ApiEndpoints.swift",
       "kind": "StringLiteral",
-      "offset": 539,
-      "length": 12,
-      "value": "\"auth\/login\""
-    },
-    {
-      "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/Core\/Common\/Network\/ApiEndpoints.swift",
-      "kind": "StringLiteral",
-      "offset": 595,
+      "offset": 716,
       "length": 18,
       "value": "\"v2\/auth\/register\""
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/Core\/Common\/Network\/ApiEndpoints.swift",
       "kind": "StringLiteral",
-      "offset": 657,
-      "length": 17,
-      "value": "\"auth\/v2\/playnow\""
-    },
-    {
-      "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/Core\/Common\/Network\/ApiEndpoints.swift",
-      "kind": "StringLiteral",
-      "offset": 718,
-      "length": 15,
-      "value": "\"auth\/playnow2\""
-    },
-    {
-      "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/Core\/Common\/Network\/ApiEndpoints.swift",
-      "kind": "StringLiteral",
-      "offset": 777,
-      "length": 12,
-      "value": "\"auth\/login\""
-    },
-    {
-      "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/Core\/Common\/Network\/ApiEndpoints.swift",
-      "kind": "StringLiteral",
-      "offset": 850,
+      "offset": 778,
       "length": 15,
       "value": "\"v2\/auth\/merge\""
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/Core\/Common\/Network\/ApiEndpoints.swift",
       "kind": "StringLiteral",
-      "offset": 1294,
-      "length": 12,
-      "value": "\"auth\/merge\""
+      "offset": 994,
+      "length": 15,
+      "value": "\"v2\/auth\/merge\""
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/Core\/Common\/Network\/ApiEndpoints.swift",
       "kind": "StringLiteral",
-      "offset": 1367,
+      "offset": 1053,
       "length": 21,
       "value": "\"v2\/auth\/link-idpass\""
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/Core\/Common\/Network\/ApiEndpoints.swift",
       "kind": "StringLiteral",
-      "offset": 1490,
+      "offset": 1176,
       "length": 25,
       "value": "\"v2\/user\/forgot-password\""
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/Core\/Common\/Network\/ApiEndpoints.swift",
       "kind": "StringLiteral",
-      "offset": 1636,
+      "offset": 1322,
       "length": 12,
       "value": "\"v2\/user\/me\""
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/Core\/Common\/Network\/ApiEndpoints.swift",
       "kind": "StringLiteral",
-      "offset": 1733,
+      "offset": 1419,
       "length": 12,
       "value": "\"v2\/user\/me\""
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/Core\/Common\/Network\/ApiEndpoints.swift",
       "kind": "StringLiteral",
-      "offset": 1797,
+      "offset": 1483,
       "length": 25,
       "value": "\"v2\/user\/change-password\""
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/Core\/Common\/Network\/ApiEndpoints.swift",
       "kind": "StringLiteral",
-      "offset": 1874,
+      "offset": 1560,
       "length": 29,
       "value": "\"v2\/user\/verify-email-status\""
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/Core\/Common\/Network\/ApiEndpoints.swift",
       "kind": "StringLiteral",
-      "offset": 1980,
+      "offset": 1666,
       "length": 30,
       "value": "\"v2\/user\/verify-email-request\""
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/Core\/Common\/Network\/ApiEndpoints.swift",
       "kind": "StringLiteral",
-      "offset": 2086,
-      "length": 18,
-      "value": "\"user\/request-otp\""
-    },
-    {
-      "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/Core\/Common\/Network\/ApiEndpoints.swift",
-      "kind": "StringLiteral",
-      "offset": 2474,
-      "length": 17,
-      "value": "\"user\/verify-otp\""
-    },
-    {
-      "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/Core\/Common\/Network\/ApiEndpoints.swift",
-      "kind": "StringLiteral",
-      "offset": 2577,
+      "offset": 1772,
       "length": 27,
       "value": "\"v2\/user\/request-phone-otp\""
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/Core\/Common\/Network\/ApiEndpoints.swift",
       "kind": "StringLiteral",
-      "offset": 2656,
+      "offset": 1851,
       "length": 26,
       "value": "\"v2\/user\/verify-phone-otp\""
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/Core\/Common\/Network\/ApiEndpoints.swift",
       "kind": "StringLiteral",
-      "offset": 2734,
+      "offset": 1929,
       "length": 19,
       "value": "\"v2\/user\/game-role\""
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/Core\/Common\/Network\/ApiEndpoints.swift",
       "kind": "StringLiteral",
-      "offset": 2862,
-      "length": 18,
-      "value": "\"user\/transferIAP\""
+      "offset": 2057,
+      "length": 21,
+      "value": "\"v2\/user\/transferIAP\""
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/Core\/Common\/Network\/ApiEndpoints.swift",
       "kind": "StringLiteral",
-      "offset": 2924,
-      "length": 9,
-      "value": "\"product\""
-    },
-    {
-      "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/Core\/Common\/Network\/ApiEndpoints.swift",
-      "kind": "StringLiteral",
-      "offset": 3007,
-      "length": 15,
-      "value": "\"statics\/level\""
-    },
-    {
-      "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/Core\/Common\/Network\/ApiEndpoints.swift",
-      "kind": "StringLiteral",
-      "offset": 3196,
+      "offset": 2234,
       "length": 15,
       "value": "\"v2\/push\/token\""
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/Core\/Common\/Network\/ApiEndpoints.swift",
       "kind": "StringLiteral",
-      "offset": 3295,
+      "offset": 2333,
       "length": 15,
       "value": "\"v2\/push\/token\""
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/Core\/Common\/Network\/ApiEndpoints.swift",
       "kind": "StringLiteral",
-      "offset": 3406,
-      "length": 8,
-      "value": "\"config\""
-    },
-    {
-      "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/Core\/Common\/Network\/ApiEndpoints.swift",
-      "kind": "StringLiteral",
-      "offset": 3452,
+      "offset": 2446,
       "length": 11,
       "value": "\"v2\/config\""
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/Core\/Common\/Network\/ApiEndpoints.swift",
       "kind": "StringLiteral",
-      "offset": 3566,
+      "offset": 2560,
       "length": 5,
       "value": "\"GET\""
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/Core\/Common\/Network\/ApiEndpoints.swift",
       "kind": "StringLiteral",
-      "offset": 3605,
+      "offset": 2599,
       "length": 6,
       "value": "\"POST\""
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/Core\/Common\/Network\/ApiEndpoints.swift",
       "kind": "StringLiteral",
-      "offset": 3645,
+      "offset": 2639,
       "length": 5,
       "value": "\"PUT\""
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/Core\/Common\/Network\/ApiEndpoints.swift",
       "kind": "StringLiteral",
-      "offset": 3758,
+      "offset": 2752,
       "length": 15,
       "value": "\"Authorization\""
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/Core\/Common\/Network\/ApiEndpoints.swift",
       "kind": "StringLiteral",
-      "offset": 3816,
+      "offset": 2810,
       "length": 14,
       "value": "\"Content-Type\""
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/Core\/Common\/Network\/ApiEndpoints.swift",
       "kind": "StringLiteral",
-      "offset": 3873,
+      "offset": 2867,
       "length": 18,
       "value": "\"application\/json\""
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/Core\/Common\/Network\/ApiEndpoints.swift",
       "kind": "IntegerLiteral",
-      "offset": 4169,
+      "offset": 3163,
       "length": 1,
       "value": "2"
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/Core\/Common\/Network\/ApiEndpoints.swift",
       "kind": "StringLiteral",
-      "offset": 4846,
+      "offset": 3840,
       "length": 74,
       "value": "\"922721388751-h8dvfvuqosbs51l66ld0o0cauufqrpvt.apps.googleusercontent.com\""
     },
@@ -65922,21 +65431,21 @@
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/Core\/Payment\/Data\/PaymentRepositoryImpl.swift",
       "kind": "StringLiteral",
-      "offset": 4106,
+      "offset": 4112,
       "length": 16,
       "value": "\"transaction_id\""
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/Core\/Payment\/Data\/PaymentRepositoryImpl.swift",
       "kind": "IntegerLiteral",
-      "offset": 4893,
+      "offset": 4899,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/Core\/Payment\/Data\/PaymentRepositoryImpl.swift",
       "kind": "BooleanLiteral",
-      "offset": 5121,
+      "offset": 5127,
       "length": 4,
       "value": "true"
     },
@@ -66076,7 +65585,7 @@
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/Core\/Payment\/OEGPayment.swift",
       "kind": "Array",
-      "offset": 24976,
+      "offset": 26034,
       "length": 45,
       "value": "[\"TestReceiptInProduction\", \"InvalidReceipt\"]"
     },
@@ -66784,6 +66293,13 @@
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Auth\/Popups\/ForceUpdatePopupReattachState.swift",
       "kind": "BooleanLiteral",
       "offset": 1399,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Auth\/Popups\/LinkAccountOverlayState.swift",
+      "kind": "BooleanLiteral",
+      "offset": 2684,
       "length": 5,
       "value": "false"
     },
@@ -69688,14 +69204,14 @@
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Public\/OEGManager.swift",
       "kind": "StringLiteral",
-      "offset": 67071,
+      "offset": 67220,
       "length": 26,
       "value": "\"OEGSDKWillPresentLoginUI\""
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Public\/OEGManager.swift",
       "kind": "StringLiteral",
-      "offset": 67158,
+      "offset": 67307,
       "length": 25,
       "value": "\"OEGSDKDidDismissLoginUI\""
     },
