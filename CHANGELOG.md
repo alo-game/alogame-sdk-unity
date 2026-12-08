@@ -2,6 +2,16 @@
 
 All notable changes to this package are documented here.
 
+## [1.1.0] - 2026-12-08
+
+Ships the native Android SDK **1.6.0** and iOS SDK **1.6.0**. No C# API changes.
+
+### Changed — light screens
+- **Android and iOS:** in the light look, the screens now sit on a translucent dark backdrop (the
+  game shows through) with the white card on top, like the Alo web login. Dark is unchanged.
+- **Android and iOS:** in the light look, the Google, Facebook and Apple sign-in buttons use their
+  own brand-colour icons on a white tile instead of the dark disc. Nothing to do in Unity.
+
 ## [1.0.3] - 2026-12-08
 
 Ships the native Android SDK **1.5.6** and iOS SDK **1.5.8**. No C# API changes.
