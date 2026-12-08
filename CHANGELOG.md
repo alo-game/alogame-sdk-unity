@@ -2,6 +2,27 @@
 
 All notable changes to this package are documented here.
 
+## [1.0.3] - 2026-12-08
+
+Ships the native Android SDK **1.5.6** and iOS SDK **1.5.8**. No C# API changes.
+
+### Added — light or dark screens
+- **Android and iOS:** the SDK screens (login, register, OTP, profile, dashboard, popups, floating
+  button, banners) have a light look next to the dark one. Your operator picks one per game and
+  platform in the Console (`core.ui_theme` = `"light"` or `"dark"`). Dark stays the default, so no
+  game changes until it is set. Nothing to do in Unity.
+
+### Changed
+- **Android and iOS:** a new Alo ID password is 6–40 characters, with no uppercase, digit or
+  special-character rule. Signing in only checks that the username and password are not empty, so
+  existing accounts with older usernames or passwords still sign in.
+- **Android and iOS:** `af_login_success` is logged on every sign-in, whatever the source (it used
+  to be manual sign-ins only), once per session.
+
+### Fixed
+- **Android:** refreshing the profile no longer turns a guest account into a regular one.
+- **iOS:** binding a guest merges it in place instead of registering a new Alo ID.
+
 ## [1.0.2] - 2026-11-28
 
 Ships the native Android SDK **1.5.5** and iOS SDK **1.5.7**. No C# API changes.

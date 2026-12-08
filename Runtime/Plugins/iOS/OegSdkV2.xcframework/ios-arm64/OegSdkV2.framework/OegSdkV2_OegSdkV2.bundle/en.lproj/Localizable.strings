@@ -33,12 +33,12 @@
 "oeg_password_mismatch" = "Passwords do not match";
 "oeg_fill_all_fields" = "Please fill in all fields";
 "oeg_password_changed_success" = "Password changed successfully";
-"oeg_password_invalid_length" = "Password must be 6–100 characters";
+"oeg_password_invalid_length" = "Password must be 6 to 40 characters";
 "oeg_username_too_short" = "Username must be at least 6 characters";
 "oeg_username_invalid_length" = "Username must be between 6 and 12 characters";
 "oeg_username_invalid_chars" = "Username can only contain letters (a-z), numbers, and underscore (_)";
 "oeg_password_too_short" = "Password must be at least 6 characters";
-"oeg_password_complexity" = "Password must contain at least 1 uppercase letter, 1 lowercase letter, 1 digit, and 1 special character";
+"oeg_password_length" = "Password must be 6 to 40 characters";
 
 /* Update Profile */
 "oeg_update_profile" = "Update Information";

@@ -33,11 +33,11 @@
 "oeg_password_mismatch" = "两次密码输入不一致";
 "oeg_fill_all_fields" = "请填写所有字段";
 "oeg_password_changed_success" = "密码修改成功";
-"oeg_password_invalid_length" = "密码长度需为6到100个字符";
+"oeg_password_invalid_length" = "密码长度须为6至40个字符";
 "oeg_username_too_short" = "用户名至少需要6个字符";
 "oeg_username_invalid_length" = "用户名长度必须在6到12个字符之间";
 "oeg_password_too_short" = "密码至少需要6个字符";
-"oeg_password_complexity" = "密码必须包含至少1个大写字母、1个小写字母、1个数字和1个特殊字符";
+"oeg_password_length" = "密码长度须为6至40个字符";
 
 /* Update Profile */
 "oeg_update_profile" = "更新个人信息";

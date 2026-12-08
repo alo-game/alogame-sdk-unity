@@ -723,6 +723,9 @@ public struct SdkConfig : Swift::Codable {
   public var loginVisibilityTK: Swift::Bool {
     get
   }
+  public var resolvedUiTheme: OegSdkV2::OEGUiTheme {
+    get
+  }
   public var isBanner18Enabled: Swift::Bool {
     get
   }
@@ -743,12 +746,23 @@ public struct CoreConfig : Swift::Codable {
   public let notificationTitle: Swift::String
   public let debugEnv: Swift::Bool
   public let userInfoAutoPopup: Swift::Bool
+  public let uiTheme: Swift::String?
   public let enableIdPass: Swift::Bool
   public let fullFormMerge: Swift::Bool
   public let verifyOtp: Swift::Bool
-  public init(gameId: Swift::Int = 0, apiBaseUrl: Swift::String? = nil, userInfoFullnameRequired: Swift::Bool = false, userInfoBirthdayRequired: Swift::Bool = false, userInfoEmailRequired: Swift::Bool = false, userInfoPhoneRequired: Swift::Bool = false, notificationChannelId: Swift::String = "oeg_sdk_channel", notificationTitle: Swift::String = "Notification", debugEnv: Swift::Bool = false, userInfoAutoPopup: Swift::Bool = false, enableIdPass: Swift::Bool = true, fullFormMerge: Swift::Bool = true, verifyOtp: Swift::Bool = false)
+  public init(gameId: Swift::Int = 0, apiBaseUrl: Swift::String? = nil, userInfoFullnameRequired: Swift::Bool = false, userInfoBirthdayRequired: Swift::Bool = false, userInfoEmailRequired: Swift::Bool = false, userInfoPhoneRequired: Swift::Bool = false, notificationChannelId: Swift::String = "oeg_sdk_channel", notificationTitle: Swift::String = "Notification", debugEnv: Swift::Bool = false, userInfoAutoPopup: Swift::Bool = false, uiTheme: Swift::String? = nil, enableIdPass: Swift::Bool = true, fullFormMerge: Swift::Bool = true, verifyOtp: Swift::Bool = false)
   public init(from decoder: any Swift::Decoder) throws
   public func encode(to encoder: any Swift::Encoder) throws
+}
+public enum OEGUiTheme : Swift::Equatable {
+  case dark
+  case light
+  public init(raw: Swift::String?)
+  public static func == (a: OegSdkV2::OEGUiTheme, b: OegSdkV2::OEGUiTheme) -> Swift::Bool
+  public func hash(into hasher: inout Swift::Hasher)
+  public var hashValue: Swift::Int {
+    get
+  }
 }
 public struct LoggingConfig : Swift::Codable {
   public let sentryDsn: Swift::String?
@@ -1050,6 +1064,9 @@ public typealias OEGIAPCallback = (OegSdkV2::OEGIAPStatus, Swift::String, Founda
   public var activeConfig: OegSdkV2::SdkConfig {
     get
   }
+  public var resolvedUiTheme: OegSdkV2::OEGUiTheme {
+    get
+  }
   public func refreshConfigAsync() async
   @objc public func checkInitialized() -> Swift::Bool
   @objc public static func setGameRole(serverId: Swift::String, serverName: Swift::String? = nil, roleId: Swift::String, roleName: Swift::String? = nil, level: Swift::Int = 0)
@@ -1094,6 +1111,7 @@ public struct OEGValidator {
   public static let passwordMinLength: Swift::Int
   public static let passwordMaxLength: Swift::Int
   public static func validatePassword(_ password: Swift::String) -> OegSdkV2::ValidationResult
+  public static func validateCurrentPassword(_ password: Swift::String) -> OegSdkV2::ValidationResult
   public static let fullnameMinLength: Swift::Int
   public static let fullnameMaxLength: Swift::Int
   public static func validateFullname(_ fullname: Swift::String) -> OegSdkV2::ValidationResult
@@ -1353,24 +1371,57 @@ extension SwiftUICore::Color {
 }
 @available(macOS 14.0, iOS 14.0, *)
 public enum OEGColors {
-  public static let background: SwiftUICore::Color
-  public static let modalBackground: SwiftUICore::Color
-  public static let inputBackground: SwiftUICore::Color
-  public static let backgroundAlt: SwiftUICore::Color
-  public static let surfacePrimary: SwiftUICore::Color
-  public static let surfaceSecondary: SwiftUICore::Color
-  public static let surfaceButton: SwiftUICore::Color
-  public static let divider: SwiftUICore::Color
+  public static var background: SwiftUICore::Color {
+    get
+  }
+  public static var modalBackground: SwiftUICore::Color {
+    get
+  }
+  public static var inputBackground: SwiftUICore::Color {
+    get
+  }
+  public static var backgroundAlt: SwiftUICore::Color {
+    get
+  }
+  public static var surfacePrimary: SwiftUICore::Color {
+    get
+  }
+  public static var surfaceSecondary: SwiftUICore::Color {
+    get
+  }
+  public static var surfaceButton: SwiftUICore::Color {
+    get
+  }
+  public static var divider: SwiftUICore::Color {
+    get
+  }
   public static let accent: SwiftUICore::Color
-  public static let border: SwiftUICore::Color
-  public static let placeholder: SwiftUICore::Color
+  public static var border: SwiftUICore::Color {
+    get
+  }
+  public static var placeholder: SwiftUICore::Color {
+    get
+  }
   public static let primaryButton: SwiftUICore::Color
-  public static let textPrimary: SwiftUICore::Color
-  public static let textSecondary: SwiftUICore::Color
-  public static let textLink: SwiftUICore::Color
-  public static let error: SwiftUICore::Color
-  public static let success: SwiftUICore::Color
-  public static let warning: SwiftUICore::Color
+  public static var textPrimary: SwiftUICore::Color {
+    get
+  }
+  public static var textSecondary: SwiftUICore::Color {
+    get
+  }
+  public static var textLink: SwiftUICore::Color {
+    get
+  }
+  public static let textOnPrimary: SwiftUICore::Color
+  public static var error: SwiftUICore::Color {
+    get
+  }
+  public static var success: SwiftUICore::Color {
+    get
+  }
+  public static var warning: SwiftUICore::Color {
+    get
+  }
 }
 public enum OEGLayout {
   public static let cornerRadiusSmall: CoreFoundation::CGFloat
@@ -1543,6 +1594,10 @@ public enum OEGStrings {
   public static var passwordTooShort: Swift::String {
     get
   }
+  public static var passwordLength: Swift::String {
+    get
+  }
+  @available(*, deprecated, message: "The Alo ID password rule has no complexity requirement; use passwordLength.")
   public static var passwordComplexity: Swift::String {
     get
   }
@@ -1967,6 +2022,7 @@ extension OegSdkV2::OEGLogLevel : Swift::RawRepresentable {}
 extension OegSdkV2::OEGLogCategory : Swift::Equatable {}
 extension OegSdkV2::OEGLogCategory : Swift::Hashable {}
 extension OegSdkV2::OEGLogCategory : Swift::RawRepresentable {}
+extension OegSdkV2::OEGUiTheme : Swift::Hashable {}
 extension OegSdkV2::TrackingConfig.OegSdkV2::ResolvedAttributionProvider : Swift::Equatable {}
 extension OegSdkV2::TrackingConfig.OegSdkV2::ResolvedAttributionProvider : Swift::Hashable {}
 extension OegSdkV2::PollerState : Swift::Equatable {}

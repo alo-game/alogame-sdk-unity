@@ -33,12 +33,12 @@
 "oeg_password_mismatch" = "Mật khẩu xác nhận không khớp";
 "oeg_fill_all_fields" = "Vui lòng nhập đầy đủ thông tin";
 "oeg_password_changed_success" = "Đổi mật khẩu thành công";
-"oeg_password_invalid_length" = "Mật khẩu phải có từ 6 đến 100 ký tự";
+"oeg_password_invalid_length" = "Mật khẩu phải từ 6 đến 40 ký tự";
 "oeg_username_too_short" = "Tên đăng nhập tối thiểu 6 ký tự";
 "oeg_username_invalid_length" = "Tài khoản phải có độ dài từ 6 đến 12 ký tự";
 "oeg_username_invalid_chars" = "Tên tài khoản chỉ được chứa chữ cái (a-z), chữ số và dấu gạch dưới (_)";
 "oeg_password_too_short" = "Mật khẩu tối thiểu 6 ký tự";
-"oeg_password_complexity" = "Mật khẩu phải có ít nhất 1 chữ hoa, 1 chữ thường, 1 chữ số và 1 ký tự đặc biệt";
+"oeg_password_length" = "Mật khẩu phải từ 6 đến 40 ký tự";
 
 /* Update Profile */
 "oeg_update_profile" = "Cập nhật thông tin";

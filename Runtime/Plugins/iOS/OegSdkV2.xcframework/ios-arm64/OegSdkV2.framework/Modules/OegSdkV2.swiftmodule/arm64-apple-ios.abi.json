@@ -22401,6 +22401,13 @@
         "moduleName": "OegSdkV2"
       },
       {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "OegSdkV2"
+      },
+      {
         "kind": "TypeDecl",
         "name": "RemoteConfigRepository",
         "printedName": "RemoteConfigRepository",
@@ -23378,6 +23385,47 @@
           },
           {
             "kind": "Var",
+            "name": "resolvedUiTheme",
+            "printedName": "resolvedUiTheme",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "OEGUiTheme",
+                "printedName": "OegSdkV2.OEGUiTheme",
+                "usr": "s:8OegSdkV210OEGUiThemeO"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:8OegSdkV20B6ConfigV15resolvedUiThemeAA05OEGUiG0Ovp",
+            "mangledName": "$s8OegSdkV20B6ConfigV15resolvedUiThemeAA05OEGUiG0Ovp",
+            "moduleName": "OegSdkV2",
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "OEGUiTheme",
+                    "printedName": "OegSdkV2.OEGUiTheme",
+                    "usr": "s:8OegSdkV210OEGUiThemeO"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:8OegSdkV20B6ConfigV15resolvedUiThemeAA05OEGUiG0Ovg",
+                "mangledName": "$s8OegSdkV20B6ConfigV15resolvedUiThemeAA05OEGUiG0Ovg",
+                "moduleName": "OegSdkV2",
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
             "name": "isBanner18Enabled",
             "printedName": "isBanner18Enabled",
             "children": [
@@ -24054,6 +24102,67 @@
           },
           {
             "kind": "Var",
+            "name": "uiTheme",
+            "printedName": "uiTheme",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:8OegSdkV210CoreConfigV7uiThemeSSSgvp",
+            "mangledName": "$s8OegSdkV210CoreConfigV7uiThemeSSSgvp",
+            "moduleName": "OegSdkV2",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Swift.String?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:8OegSdkV210CoreConfigV7uiThemeSSSgvg",
+                "mangledName": "$s8OegSdkV210CoreConfigV7uiThemeSSSgvg",
+                "moduleName": "OegSdkV2",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
             "name": "enableIdPass",
             "printedName": "enableIdPass",
             "children": [
@@ -24188,7 +24297,7 @@
           {
             "kind": "Constructor",
             "name": "init",
-            "printedName": "init(gameId:apiBaseUrl:userInfoFullnameRequired:userInfoBirthdayRequired:userInfoEmailRequired:userInfoPhoneRequired:notificationChannelId:notificationTitle:debugEnv:userInfoAutoPopup:enableIdPass:fullFormMerge:verifyOtp:)",
+            "printedName": "init(gameId:apiBaseUrl:userInfoFullnameRequired:userInfoBirthdayRequired:userInfoEmailRequired:userInfoPhoneRequired:notificationChannelId:notificationTitle:debugEnv:userInfoAutoPopup:uiTheme:enableIdPass:fullFormMerge:verifyOtp:)",
             "children": [
               {
                 "kind": "TypeNominal",
@@ -24276,6 +24385,21 @@
               },
               {
                 "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
                 "name": "Bool",
                 "printedName": "Swift.Bool",
                 "hasDefaultArg": true,
@@ -24297,8 +24421,8 @@
               }
             ],
             "declKind": "Constructor",
-            "usr": "s:8OegSdkV210CoreConfigV6gameId10apiBaseUrl24userInfoFullnameRequired0kl8BirthdayN00kl5EmailN00kl5PhoneN0019notificationChannelG00R5Title8debugEnv0kL9AutoPopup06enableG4Pass13fullFormMerge9verifyOtpACSi_SSSgS4bS2SS5btcfc",
-            "mangledName": "$s8OegSdkV210CoreConfigV6gameId10apiBaseUrl24userInfoFullnameRequired0kl8BirthdayN00kl5EmailN00kl5PhoneN0019notificationChannelG00R5Title8debugEnv0kL9AutoPopup06enableG4Pass13fullFormMerge9verifyOtpACSi_SSSgS4bS2SS5btcfc",
+            "usr": "s:8OegSdkV210CoreConfigV6gameId10apiBaseUrl24userInfoFullnameRequired0kl8BirthdayN00kl5EmailN00kl5PhoneN0019notificationChannelG00R5Title8debugEnv0kL9AutoPopup7uiTheme06enableG4Pass13fullFormMerge9verifyOtpACSi_SSSgS4bS2SS2bARS3btcfc",
+            "mangledName": "$s8OegSdkV210CoreConfigV6gameId10apiBaseUrl24userInfoFullnameRequired0kl8BirthdayN00kl5EmailN00kl5PhoneN0019notificationChannelG00R5Title8debugEnv0kL9AutoPopup7uiTheme06enableG4Pass13fullFormMerge9verifyOtpACSi_SSSgS4bS2SS2bARS3btcfc",
             "moduleName": "OegSdkV2",
             "declAttributes": [
               "AccessControl",
@@ -24396,6 +24520,256 @@
             "printedName": "Escapable",
             "usr": "s:s9EscapableP",
             "mangledName": "$ss9EscapableP"
+          }
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "OEGUiTheme",
+        "printedName": "OEGUiTheme",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "dark",
+            "printedName": "dark",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(OegSdkV2.OEGUiTheme.Type) -> OegSdkV2.OEGUiTheme",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "OEGUiTheme",
+                    "printedName": "OegSdkV2.OEGUiTheme",
+                    "usr": "s:8OegSdkV210OEGUiThemeO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "OegSdkV2.OEGUiTheme.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "OEGUiTheme",
+                        "printedName": "OegSdkV2.OEGUiTheme",
+                        "usr": "s:8OegSdkV210OEGUiThemeO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:8OegSdkV210OEGUiThemeO4darkyA2CmF",
+            "mangledName": "$s8OegSdkV210OEGUiThemeO4darkyA2CmF",
+            "moduleName": "OegSdkV2"
+          },
+          {
+            "kind": "Var",
+            "name": "light",
+            "printedName": "light",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(OegSdkV2.OEGUiTheme.Type) -> OegSdkV2.OEGUiTheme",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "OEGUiTheme",
+                    "printedName": "OegSdkV2.OEGUiTheme",
+                    "usr": "s:8OegSdkV210OEGUiThemeO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "OegSdkV2.OEGUiTheme.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "OEGUiTheme",
+                        "printedName": "OegSdkV2.OEGUiTheme",
+                        "usr": "s:8OegSdkV210OEGUiThemeO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:8OegSdkV210OEGUiThemeO5lightyA2CmF",
+            "mangledName": "$s8OegSdkV210OEGUiThemeO5lightyA2CmF",
+            "moduleName": "OegSdkV2"
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(raw:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "OEGUiTheme",
+                "printedName": "OegSdkV2.OEGUiTheme",
+                "usr": "s:8OegSdkV210OEGUiThemeO"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:8OegSdkV210OEGUiThemeO3rawACSSSg_tcfc",
+            "mangledName": "$s8OegSdkV210OEGUiThemeO3rawACSSSg_tcfc",
+            "moduleName": "OegSdkV2",
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Var",
+            "name": "hashValue",
+            "printedName": "hashValue",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:8OegSdkV210OEGUiThemeO9hashValueSivp",
+            "mangledName": "$s8OegSdkV210OEGUiThemeO9hashValueSivp",
+            "moduleName": "OegSdkV2",
+            "implicit": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Int",
+                    "printedName": "Swift.Int",
+                    "usr": "s:Si"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:8OegSdkV210OEGUiThemeO9hashValueSivg",
+                "mangledName": "$s8OegSdkV210OEGUiThemeO9hashValueSivg",
+                "moduleName": "OegSdkV2",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Function",
+            "name": "hash",
+            "printedName": "hash(into:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Hasher",
+                "printedName": "Swift.Hasher",
+                "paramValueOwnership": "InOut",
+                "usr": "s:s6HasherV"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:8OegSdkV210OEGUiThemeO4hash4intoys6HasherVz_tF",
+            "mangledName": "$s8OegSdkV210OEGUiThemeO4hash4intoys6HasherVz_tF",
+            "moduleName": "OegSdkV2",
+            "implicit": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "==",
+            "printedName": "==(_:_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "OEGUiTheme",
+                "printedName": "OegSdkV2.OEGUiTheme",
+                "usr": "s:8OegSdkV210OEGUiThemeO"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "OEGUiTheme",
+                "printedName": "OegSdkV2.OEGUiTheme",
+                "usr": "s:8OegSdkV210OEGUiThemeO"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:8OegSdkV210OEGUiThemeO2eeoiySbAC_ACtFZ",
+            "mangledName": "$s8OegSdkV210OEGUiThemeO2eeoiySbAC_ACtFZ",
+            "moduleName": "OegSdkV2",
+            "static": true,
+            "implicit": true,
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Enum",
+        "usr": "s:8OegSdkV210OEGUiThemeO",
+        "mangledName": "$s8OegSdkV210OEGUiThemeO",
+        "moduleName": "OegSdkV2",
+        "declAttributes": [
+          "AccessControl",
+          "RawDocComment"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Hashable",
+            "printedName": "Hashable",
+            "usr": "s:SH",
+            "mangledName": "$sSH"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
           }
         ]
       },
@@ -35542,6 +35916,47 @@
             ]
           },
           {
+            "kind": "Var",
+            "name": "resolvedUiTheme",
+            "printedName": "resolvedUiTheme",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "OEGUiTheme",
+                "printedName": "OegSdkV2.OEGUiTheme",
+                "usr": "s:8OegSdkV210OEGUiThemeO"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:8OegSdkV20aB4CoreC15resolvedUiThemeAA05OEGUiG0Ovp",
+            "mangledName": "$s8OegSdkV20aB4CoreC15resolvedUiThemeAA05OEGUiG0Ovp",
+            "moduleName": "OegSdkV2",
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "OEGUiTheme",
+                    "printedName": "OegSdkV2.OEGUiTheme",
+                    "usr": "s:8OegSdkV210OEGUiThemeO"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:8OegSdkV20aB4CoreC15resolvedUiThemeAA05OEGUiG0Ovg",
+                "mangledName": "$s8OegSdkV20aB4CoreC15resolvedUiThemeAA05OEGUiG0Ovg",
+                "moduleName": "OegSdkV2",
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
             "kind": "Function",
             "name": "refreshConfigAsync",
             "printedName": "refreshConfigAsync()",
@@ -36955,6 +37370,35 @@
             "declKind": "Func",
             "usr": "s:8OegSdkV212OEGValidatorV16validatePasswordyAA16ValidationResultOSSFZ",
             "mangledName": "$s8OegSdkV212OEGValidatorV16validatePasswordyAA16ValidationResultOSSFZ",
+            "moduleName": "OegSdkV2",
+            "static": true,
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "validateCurrentPassword",
+            "printedName": "validateCurrentPassword(_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "ValidationResult",
+                "printedName": "OegSdkV2.ValidationResult",
+                "usr": "s:8OegSdkV216ValidationResultO"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:8OegSdkV212OEGValidatorV23validateCurrentPasswordyAA16ValidationResultOSSFZ",
+            "mangledName": "$s8OegSdkV212OEGValidatorV23validateCurrentPasswordyAA16ValidationResultOSSFZ",
             "moduleName": "OegSdkV2",
             "static": true,
             "declAttributes": [
@@ -43881,6 +44325,13 @@
         "moduleName": "OegSdkV2"
       },
       {
+        "kind": "Import",
+        "name": "Combine",
+        "printedName": "Combine",
+        "declKind": "Import",
+        "moduleName": "OegSdkV2"
+      },
+      {
         "kind": "TypeDecl",
         "name": "ForgotPasswordViewController",
         "printedName": "ForgotPasswordViewController",
@@ -45703,6 +46154,13 @@
         "moduleName": "OegSdkV2"
       },
       {
+        "kind": "Import",
+        "name": "Combine",
+        "printedName": "Combine",
+        "declKind": "Import",
+        "moduleName": "OegSdkV2"
+      },
+      {
         "kind": "TypeDecl",
         "name": "LoginViewController",
         "printedName": "LoginViewController",
@@ -46482,6 +46940,13 @@
         "moduleName": "OegSdkV2"
       },
       {
+        "kind": "Import",
+        "name": "Combine",
+        "printedName": "Combine",
+        "declKind": "Import",
+        "moduleName": "OegSdkV2"
+      },
+      {
         "kind": "TypeDecl",
         "name": "ProfileViewController",
         "printedName": "ProfileViewController",
@@ -47017,6 +47482,13 @@
       },
       {
         "kind": "Import",
+        "name": "Combine",
+        "printedName": "Combine",
+        "declKind": "Import",
+        "moduleName": "OegSdkV2"
+      },
+      {
+        "kind": "Import",
         "name": "SwiftUI",
         "printedName": "SwiftUI",
         "declKind": "Import",
@@ -47517,6 +47989,13 @@
         "kind": "Import",
         "name": "SwiftUI",
         "printedName": "SwiftUI",
+        "declKind": "Import",
+        "moduleName": "OegSdkV2"
+      },
+      {
+        "kind": "Import",
+        "name": "Combine",
+        "printedName": "Combine",
         "declKind": "Import",
         "moduleName": "OegSdkV2"
       },
@@ -48101,6 +48580,13 @@
         "kind": "Import",
         "name": "SwiftUI",
         "printedName": "SwiftUI",
+        "declKind": "Import",
+        "moduleName": "OegSdkV2"
+      },
+      {
+        "kind": "Import",
+        "name": "Combine",
+        "printedName": "Combine",
         "declKind": "Import",
         "moduleName": "OegSdkV2"
       },
@@ -49407,13 +49893,9 @@
             "moduleName": "OegSdkV2",
             "static": true,
             "declAttributes": [
-              "HasInitialValue",
-              "HasStorage",
               "AccessControl",
               "RawDocComment"
             ],
-            "isLet": true,
-            "hasStorage": true,
             "accessors": [
               {
                 "kind": "Accessor",
@@ -49432,7 +49914,6 @@
                 "mangledName": "$s8OegSdkV29OEGColorsO10background7SwiftUI5ColorVvgZ",
                 "moduleName": "OegSdkV2",
                 "static": true,
-                "implicit": true,
                 "accessorKind": "get"
               }
             ]
@@ -49455,13 +49936,9 @@
             "moduleName": "OegSdkV2",
             "static": true,
             "declAttributes": [
-              "HasInitialValue",
-              "HasStorage",
               "AccessControl",
               "RawDocComment"
             ],
-            "isLet": true,
-            "hasStorage": true,
             "accessors": [
               {
                 "kind": "Accessor",
@@ -49480,7 +49957,6 @@
                 "mangledName": "$s8OegSdkV29OEGColorsO15modalBackground7SwiftUI5ColorVvgZ",
                 "moduleName": "OegSdkV2",
                 "static": true,
-                "implicit": true,
                 "accessorKind": "get"
               }
             ]
@@ -49503,13 +49979,9 @@
             "moduleName": "OegSdkV2",
             "static": true,
             "declAttributes": [
-              "HasInitialValue",
-              "HasStorage",
               "AccessControl",
               "RawDocComment"
             ],
-            "isLet": true,
-            "hasStorage": true,
             "accessors": [
               {
                 "kind": "Accessor",
@@ -49528,7 +50000,6 @@
                 "mangledName": "$s8OegSdkV29OEGColorsO15inputBackground7SwiftUI5ColorVvgZ",
                 "moduleName": "OegSdkV2",
                 "static": true,
-                "implicit": true,
                 "accessorKind": "get"
               }
             ]
@@ -49551,13 +50022,9 @@
             "moduleName": "OegSdkV2",
             "static": true,
             "declAttributes": [
-              "HasInitialValue",
-              "HasStorage",
               "AccessControl",
               "RawDocComment"
             ],
-            "isLet": true,
-            "hasStorage": true,
             "accessors": [
               {
                 "kind": "Accessor",
@@ -49576,7 +50043,6 @@
                 "mangledName": "$s8OegSdkV29OEGColorsO13backgroundAlt7SwiftUI5ColorVvgZ",
                 "moduleName": "OegSdkV2",
                 "static": true,
-                "implicit": true,
                 "accessorKind": "get"
               }
             ]
@@ -49599,12 +50065,8 @@
             "moduleName": "OegSdkV2",
             "static": true,
             "declAttributes": [
-              "HasInitialValue",
-              "HasStorage",
               "AccessControl"
             ],
-            "isLet": true,
-            "hasStorage": true,
             "accessors": [
               {
                 "kind": "Accessor",
@@ -49623,7 +50085,6 @@
                 "mangledName": "$s8OegSdkV29OEGColorsO14surfacePrimary7SwiftUI5ColorVvgZ",
                 "moduleName": "OegSdkV2",
                 "static": true,
-                "implicit": true,
                 "accessorKind": "get"
               }
             ]
@@ -49646,12 +50107,8 @@
             "moduleName": "OegSdkV2",
             "static": true,
             "declAttributes": [
-              "HasInitialValue",
-              "HasStorage",
               "AccessControl"
             ],
-            "isLet": true,
-            "hasStorage": true,
             "accessors": [
               {
                 "kind": "Accessor",
@@ -49670,7 +50127,6 @@
                 "mangledName": "$s8OegSdkV29OEGColorsO16surfaceSecondary7SwiftUI5ColorVvgZ",
                 "moduleName": "OegSdkV2",
                 "static": true,
-                "implicit": true,
                 "accessorKind": "get"
               }
             ]
@@ -49693,12 +50149,8 @@
             "moduleName": "OegSdkV2",
             "static": true,
             "declAttributes": [
-              "HasInitialValue",
-              "HasStorage",
               "AccessControl"
             ],
-            "isLet": true,
-            "hasStorage": true,
             "accessors": [
               {
                 "kind": "Accessor",
@@ -49717,7 +50169,6 @@
                 "mangledName": "$s8OegSdkV29OEGColorsO13surfaceButton7SwiftUI5ColorVvgZ",
                 "moduleName": "OegSdkV2",
                 "static": true,
-                "implicit": true,
                 "accessorKind": "get"
               }
             ]
@@ -49740,12 +50191,8 @@
             "moduleName": "OegSdkV2",
             "static": true,
             "declAttributes": [
-              "HasInitialValue",
-              "HasStorage",
               "AccessControl"
             ],
-            "isLet": true,
-            "hasStorage": true,
             "accessors": [
               {
                 "kind": "Accessor",
@@ -49764,7 +50211,6 @@
                 "mangledName": "$s8OegSdkV29OEGColorsO7divider7SwiftUI5ColorVvgZ",
                 "moduleName": "OegSdkV2",
                 "static": true,
-                "implicit": true,
                 "accessorKind": "get"
               }
             ]
@@ -49834,13 +50280,9 @@
             "moduleName": "OegSdkV2",
             "static": true,
             "declAttributes": [
-              "HasInitialValue",
-              "HasStorage",
               "AccessControl",
               "RawDocComment"
             ],
-            "isLet": true,
-            "hasStorage": true,
             "accessors": [
               {
                 "kind": "Accessor",
@@ -49859,7 +50301,6 @@
                 "mangledName": "$s8OegSdkV29OEGColorsO6border7SwiftUI5ColorVvgZ",
                 "moduleName": "OegSdkV2",
                 "static": true,
-                "implicit": true,
                 "accessorKind": "get"
               }
             ]
@@ -49882,13 +50323,9 @@
             "moduleName": "OegSdkV2",
             "static": true,
             "declAttributes": [
-              "HasInitialValue",
-              "HasStorage",
               "AccessControl",
               "RawDocComment"
             ],
-            "isLet": true,
-            "hasStorage": true,
             "accessors": [
               {
                 "kind": "Accessor",
@@ -49907,7 +50344,6 @@
                 "mangledName": "$s8OegSdkV29OEGColorsO11placeholder7SwiftUI5ColorVvgZ",
                 "moduleName": "OegSdkV2",
                 "static": true,
-                "implicit": true,
                 "accessorKind": "get"
               }
             ]
@@ -49978,13 +50414,9 @@
             "moduleName": "OegSdkV2",
             "static": true,
             "declAttributes": [
-              "HasInitialValue",
-              "HasStorage",
               "AccessControl",
               "RawDocComment"
             ],
-            "isLet": true,
-            "hasStorage": true,
             "accessors": [
               {
                 "kind": "Accessor",
@@ -50003,7 +50435,6 @@
                 "mangledName": "$s8OegSdkV29OEGColorsO11textPrimary7SwiftUI5ColorVvgZ",
                 "moduleName": "OegSdkV2",
                 "static": true,
-                "implicit": true,
                 "accessorKind": "get"
               }
             ]
@@ -50026,12 +50457,8 @@
             "moduleName": "OegSdkV2",
             "static": true,
             "declAttributes": [
-              "HasInitialValue",
-              "HasStorage",
               "AccessControl"
             ],
-            "isLet": true,
-            "hasStorage": true,
             "accessors": [
               {
                 "kind": "Accessor",
@@ -50050,7 +50477,6 @@
                 "mangledName": "$s8OegSdkV29OEGColorsO13textSecondary7SwiftUI5ColorVvgZ",
                 "moduleName": "OegSdkV2",
                 "static": true,
-                "implicit": true,
                 "accessorKind": "get"
               }
             ]
@@ -50073,9 +50499,52 @@
             "moduleName": "OegSdkV2",
             "static": true,
             "declAttributes": [
+              "AccessControl"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Color",
+                    "printedName": "SwiftUI.Color",
+                    "usr": "s:7SwiftUI5ColorV"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:8OegSdkV29OEGColorsO8textLink7SwiftUI5ColorVvgZ",
+                "mangledName": "$s8OegSdkV29OEGColorsO8textLink7SwiftUI5ColorVvgZ",
+                "moduleName": "OegSdkV2",
+                "static": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "textOnPrimary",
+            "printedName": "textOnPrimary",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Color",
+                "printedName": "SwiftUI.Color",
+                "usr": "s:7SwiftUI5ColorV"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:8OegSdkV29OEGColorsO13textOnPrimary7SwiftUI5ColorVvpZ",
+            "mangledName": "$s8OegSdkV29OEGColorsO13textOnPrimary7SwiftUI5ColorVvpZ",
+            "moduleName": "OegSdkV2",
+            "static": true,
+            "declAttributes": [
               "HasInitialValue",
               "HasStorage",
-              "AccessControl"
+              "AccessControl",
+              "RawDocComment"
             ],
             "isLet": true,
             "hasStorage": true,
@@ -50093,8 +50562,8 @@
                   }
                 ],
                 "declKind": "Accessor",
-                "usr": "s:8OegSdkV29OEGColorsO8textLink7SwiftUI5ColorVvgZ",
-                "mangledName": "$s8OegSdkV29OEGColorsO8textLink7SwiftUI5ColorVvgZ",
+                "usr": "s:8OegSdkV29OEGColorsO13textOnPrimary7SwiftUI5ColorVvgZ",
+                "mangledName": "$s8OegSdkV29OEGColorsO13textOnPrimary7SwiftUI5ColorVvgZ",
                 "moduleName": "OegSdkV2",
                 "static": true,
                 "implicit": true,
@@ -50120,13 +50589,9 @@
             "moduleName": "OegSdkV2",
             "static": true,
             "declAttributes": [
-              "HasInitialValue",
-              "HasStorage",
               "AccessControl",
               "RawDocComment"
             ],
-            "isLet": true,
-            "hasStorage": true,
             "accessors": [
               {
                 "kind": "Accessor",
@@ -50145,7 +50610,6 @@
                 "mangledName": "$s8OegSdkV29OEGColorsO5error7SwiftUI5ColorVvgZ",
                 "moduleName": "OegSdkV2",
                 "static": true,
-                "implicit": true,
                 "accessorKind": "get"
               }
             ]
@@ -50168,12 +50632,8 @@
             "moduleName": "OegSdkV2",
             "static": true,
             "declAttributes": [
-              "HasInitialValue",
-              "HasStorage",
               "AccessControl"
             ],
-            "isLet": true,
-            "hasStorage": true,
             "accessors": [
               {
                 "kind": "Accessor",
@@ -50192,7 +50652,6 @@
                 "mangledName": "$s8OegSdkV29OEGColorsO7success7SwiftUI5ColorVvgZ",
                 "moduleName": "OegSdkV2",
                 "static": true,
-                "implicit": true,
                 "accessorKind": "get"
               }
             ]
@@ -50215,12 +50674,8 @@
             "moduleName": "OegSdkV2",
             "static": true,
             "declAttributes": [
-              "HasInitialValue",
-              "HasStorage",
               "AccessControl"
             ],
-            "isLet": true,
-            "hasStorage": true,
             "accessors": [
               {
                 "kind": "Accessor",
@@ -50239,7 +50694,6 @@
                 "mangledName": "$s8OegSdkV29OEGColorsO7warning7SwiftUI5ColorVvgZ",
                 "moduleName": "OegSdkV2",
                 "static": true,
-                "implicit": true,
                 "accessorKind": "get"
               }
             ]
@@ -54048,6 +54502,48 @@
           },
           {
             "kind": "Var",
+            "name": "passwordLength",
+            "printedName": "passwordLength",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:8OegSdkV210OEGStringsO14passwordLengthSSvpZ",
+            "mangledName": "$s8OegSdkV210OEGStringsO14passwordLengthSSvpZ",
+            "moduleName": "OegSdkV2",
+            "static": true,
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:8OegSdkV210OEGStringsO14passwordLengthSSvgZ",
+                "mangledName": "$s8OegSdkV210OEGStringsO14passwordLengthSSvgZ",
+                "moduleName": "OegSdkV2",
+                "static": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
             "name": "passwordComplexity",
             "printedName": "passwordComplexity",
             "children": [
@@ -54063,8 +54559,10 @@
             "mangledName": "$s8OegSdkV210OEGStringsO18passwordComplexitySSvpZ",
             "moduleName": "OegSdkV2",
             "static": true,
+            "deprecated": true,
             "declAttributes": [
-              "AccessControl"
+              "AccessControl",
+              "Available"
             ],
             "accessors": [
               {
@@ -58863,6 +59361,20 @@
         "name": "SwiftUI",
         "printedName": "SwiftUI",
         "declKind": "Import",
+        "moduleName": "OegSdkV2"
+      },
+      {
+        "kind": "Import",
+        "name": "Combine",
+        "printedName": "Combine",
+        "declKind": "Import",
+        "moduleName": "OegSdkV2"
+      },
+      {
+        "kind": "Import",
+        "name": "SwiftUI",
+        "printedName": "SwiftUI",
+        "declKind": "Import",
         "moduleName": "OegSdkV2",
         "declAttributes": [
           "RawDocComment"
@@ -62939,35 +63451,35 @@
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/Core\/Analytics\/AutoTracker.swift",
       "kind": "Array",
-      "offset": 1512,
+      "offset": 1685,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/Core\/Analytics\/AutoTracker.swift",
       "kind": "Array",
-      "offset": 1562,
+      "offset": 1735,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/Core\/Analytics\/AutoTracker.swift",
       "kind": "StringLiteral",
-      "offset": 6295,
+      "offset": 8384,
       "length": 8,
       "value": "\"manual\""
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/Core\/Analytics\/AutoTracker.swift",
       "kind": "StringLiteral",
-      "offset": 15893,
+      "offset": 18016,
       "length": 28,
       "value": "\"oeg_sdk_registered_devices\""
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/Core\/Analytics\/AutoTracker.swift",
       "kind": "StringLiteral",
-      "offset": 15959,
+      "offset": 18082,
       "length": 26,
       "value": "\"oeg_sdk_charged_accounts\""
     },
@@ -64815,37 +65327,51 @@
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/Core\/Config\/Data\/RemoteConfigRepositoryImpl.swift",
       "kind": "StringLiteral",
-      "offset": 4762,
+      "offset": 4787,
       "length": 29,
       "value": "\"user_info_fullname_required\""
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/Core\/Config\/Data\/RemoteConfigRepositoryImpl.swift",
       "kind": "StringLiteral",
-      "offset": 4832,
+      "offset": 4857,
       "length": 29,
       "value": "\"user_info_birthday_required\""
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/Core\/Config\/Data\/RemoteConfigRepositoryImpl.swift",
       "kind": "StringLiteral",
-      "offset": 4899,
+      "offset": 4924,
       "length": 26,
       "value": "\"user_info_email_required\""
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/Core\/Config\/Data\/RemoteConfigRepositoryImpl.swift",
       "kind": "StringLiteral",
-      "offset": 4963,
+      "offset": 4988,
       "length": 26,
       "value": "\"user_info_phone_required\""
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/Core\/Config\/Data\/RemoteConfigRepositoryImpl.swift",
       "kind": "StringLiteral",
-      "offset": 5023,
+      "offset": 5048,
       "length": 22,
       "value": "\"user_info_auto_popup\""
+    },
+    {
+      "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/Core\/Config\/Data\/RemoteConfigRepositoryImpl.swift",
+      "kind": "StringLiteral",
+      "offset": 5094,
+      "length": 10,
+      "value": "\"ui_theme\""
+    },
+    {
+      "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/Core\/Config\/Data\/UiThemeCache.swift",
+      "kind": "StringLiteral",
+      "offset": 307,
+      "length": 18,
+      "value": "\"oeg_sdk_ui_theme\""
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/Core\/Config\/SdkConfig.swift",
@@ -64864,406 +65390,413 @@
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/Core\/Config\/SdkConfig.swift",
       "kind": "StringLiteral",
-      "offset": 10981,
+      "offset": 11264,
       "length": 33,
       "value": "\"https:\/\/api-sdk.dev.alogame.vn\/\""
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/Core\/Config\/SdkConfig.swift",
       "kind": "StringLiteral",
-      "offset": 11051,
+      "offset": 11334,
       "length": 29,
       "value": "\"https:\/\/api-sdk.alogame.vn\/\""
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/Core\/Config\/SdkConfig.swift",
       "kind": "StringLiteral",
-      "offset": 11785,
+      "offset": 12406,
       "length": 9,
       "value": "\"game_id\""
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/Core\/Config\/SdkConfig.swift",
       "kind": "StringLiteral",
-      "offset": 11835,
+      "offset": 12456,
       "length": 29,
       "value": "\"user_info_fullname_required\""
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/Core\/Config\/SdkConfig.swift",
       "kind": "StringLiteral",
-      "offset": 11905,
+      "offset": 12526,
       "length": 29,
       "value": "\"user_info_birthday_required\""
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/Core\/Config\/SdkConfig.swift",
       "kind": "StringLiteral",
-      "offset": 11972,
+      "offset": 12593,
       "length": 26,
       "value": "\"user_info_email_required\""
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/Core\/Config\/SdkConfig.swift",
       "kind": "StringLiteral",
-      "offset": 12036,
+      "offset": 12657,
       "length": 26,
       "value": "\"user_info_phone_required\""
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/Core\/Config\/SdkConfig.swift",
       "kind": "StringLiteral",
-      "offset": 12100,
+      "offset": 12721,
       "length": 25,
       "value": "\"notification_channel_id\""
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/Core\/Config\/SdkConfig.swift",
       "kind": "StringLiteral",
-      "offset": 12159,
+      "offset": 12780,
       "length": 20,
       "value": "\"notification_title\""
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/Core\/Config\/SdkConfig.swift",
       "kind": "StringLiteral",
-      "offset": 12204,
+      "offset": 12825,
       "length": 11,
       "value": "\"debug_env\""
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/Core\/Config\/SdkConfig.swift",
       "kind": "StringLiteral",
-      "offset": 12249,
+      "offset": 12870,
       "length": 22,
       "value": "\"user_info_auto_popup\""
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/Core\/Config\/SdkConfig.swift",
       "kind": "StringLiteral",
-      "offset": 12300,
+      "offset": 12916,
+      "length": 10,
+      "value": "\"ui_theme\""
+    },
+    {
+      "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/Core\/Config\/SdkConfig.swift",
+      "kind": "StringLiteral",
+      "offset": 12955,
       "length": 15,
       "value": "\"enable_idpass\""
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/Core\/Config\/SdkConfig.swift",
       "kind": "StringLiteral",
-      "offset": 12345,
+      "offset": 13000,
       "length": 17,
       "value": "\"full_form_merge\""
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/Core\/Config\/SdkConfig.swift",
       "kind": "StringLiteral",
-      "offset": 12388,
+      "offset": 13043,
       "length": 12,
       "value": "\"verify_otp\""
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/Core\/Config\/SdkConfig.swift",
       "kind": "IntegerLiteral",
-      "offset": 12725,
+      "offset": 13380,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/Core\/Config\/SdkConfig.swift",
       "kind": "BooleanLiteral",
-      "offset": 12804,
+      "offset": 13459,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/Core\/Config\/SdkConfig.swift",
       "kind": "BooleanLiteral",
-      "offset": 12852,
+      "offset": 13507,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/Core\/Config\/SdkConfig.swift",
       "kind": "BooleanLiteral",
-      "offset": 12897,
+      "offset": 13552,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/Core\/Config\/SdkConfig.swift",
       "kind": "BooleanLiteral",
-      "offset": 12942,
+      "offset": 13597,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/Core\/Config\/SdkConfig.swift",
       "kind": "StringLiteral",
-      "offset": 12989,
+      "offset": 13644,
       "length": 17,
       "value": "\"oeg_sdk_channel\""
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/Core\/Config\/SdkConfig.swift",
       "kind": "StringLiteral",
-      "offset": 13044,
+      "offset": 13699,
       "length": 14,
       "value": "\"Notification\""
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/Core\/Config\/SdkConfig.swift",
       "kind": "BooleanLiteral",
-      "offset": 13085,
+      "offset": 13740,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/Core\/Config\/SdkConfig.swift",
       "kind": "BooleanLiteral",
-      "offset": 13126,
+      "offset": 13781,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/Core\/Config\/SdkConfig.swift",
       "kind": "BooleanLiteral",
-      "offset": 13162,
+      "offset": 13849,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/Core\/Config\/SdkConfig.swift",
       "kind": "BooleanLiteral",
-      "offset": 13198,
+      "offset": 13885,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/Core\/Config\/SdkConfig.swift",
       "kind": "BooleanLiteral",
-      "offset": 13230,
+      "offset": 13917,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/Core\/Config\/SdkConfig.swift",
       "kind": "StringLiteral",
-      "offset": 15989,
+      "offset": 18101,
       "length": 12,
       "value": "\"sentry_dsn\""
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/Core\/Config\/SdkConfig.swift",
       "kind": "StringLiteral",
-      "offset": 16030,
+      "offset": 18142,
       "length": 15,
       "value": "\"enable_timber\""
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/Core\/Config\/SdkConfig.swift",
       "kind": "BooleanLiteral",
-      "offset": 16121,
+      "offset": 18233,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/Core\/Config\/SdkConfig.swift",
       "kind": "StringLiteral",
-      "offset": 16984,
+      "offset": 19096,
       "length": 17,
       "value": "\"facebook_app_id\""
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/Core\/Config\/SdkConfig.swift",
       "kind": "StringLiteral",
-      "offset": 17037,
+      "offset": 19149,
       "length": 23,
       "value": "\"facebook_client_token\""
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/Core\/Config\/SdkConfig.swift",
       "kind": "StringLiteral",
-      "offset": 17098,
+      "offset": 19210,
       "length": 26,
       "value": "\"fb_login_protocol_scheme\""
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/Core\/Config\/SdkConfig.swift",
       "kind": "StringLiteral",
-      "offset": 17158,
+      "offset": 19270,
       "length": 22,
       "value": "\"google_web_client_id\""
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/Core\/Config\/SdkConfig.swift",
       "kind": "StringLiteral",
-      "offset": 17212,
+      "offset": 19324,
       "length": 19,
       "value": "\"tiktok_client_key\""
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/Core\/Config\/SdkConfig.swift",
       "kind": "StringLiteral",
-      "offset": 17262,
+      "offset": 19374,
       "length": 17,
       "value": "\"enable_facebook\""
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/Core\/Config\/SdkConfig.swift",
       "kind": "StringLiteral",
-      "offset": 17308,
+      "offset": 19420,
       "length": 15,
       "value": "\"enable_google\""
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/Core\/Config\/SdkConfig.swift",
       "kind": "StringLiteral",
-      "offset": 17351,
+      "offset": 19463,
       "length": 14,
       "value": "\"enable_apple\""
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/Core\/Config\/SdkConfig.swift",
       "kind": "StringLiteral",
-      "offset": 17395,
+      "offset": 19507,
       "length": 16,
       "value": "\"enable_playnow\""
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/Core\/Config\/SdkConfig.swift",
       "kind": "StringLiteral",
-      "offset": 17440,
+      "offset": 19552,
       "length": 15,
       "value": "\"enable_tiktok\""
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/Core\/Config\/SdkConfig.swift",
       "kind": "BooleanLiteral",
-      "offset": 17721,
+      "offset": 19833,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/Core\/Config\/SdkConfig.swift",
       "kind": "BooleanLiteral",
-      "offset": 17756,
+      "offset": 19868,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/Core\/Config\/SdkConfig.swift",
       "kind": "BooleanLiteral",
-      "offset": 17790,
+      "offset": 19902,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/Core\/Config\/SdkConfig.swift",
       "kind": "BooleanLiteral",
-      "offset": 17826,
+      "offset": 19938,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/Core\/Config\/SdkConfig.swift",
       "kind": "BooleanLiteral",
-      "offset": 17861,
+      "offset": 19973,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/Core\/Config\/SdkConfig.swift",
       "kind": "StringLiteral",
-      "offset": 20695,
+      "offset": 22807,
       "length": 18,
       "value": "\"adjust_app_token\""
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/Core\/Config\/SdkConfig.swift",
       "kind": "StringLiteral",
-      "offset": 20747,
+      "offset": 22859,
       "length": 20,
       "value": "\"adjust_environment\""
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/Core\/Config\/SdkConfig.swift",
       "kind": "StringLiteral",
-      "offset": 20801,
+      "offset": 22913,
       "length": 21,
       "value": "\"event_token_mapping\""
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/Core\/Config\/SdkConfig.swift",
       "kind": "StringLiteral",
-      "offset": 20854,
+      "offset": 22966,
       "length": 18,
       "value": "\"firebase_enabled\""
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/Core\/Config\/SdkConfig.swift",
       "kind": "StringLiteral",
-      "offset": 20903,
+      "offset": 23015,
       "length": 17,
       "value": "\"firebase_events\""
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/Core\/Config\/SdkConfig.swift",
       "kind": "StringLiteral",
-      "offset": 20956,
+      "offset": 23068,
       "length": 22,
       "value": "\"attribution_provider\""
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/Core\/Config\/SdkConfig.swift",
       "kind": "StringLiteral",
-      "offset": 21010,
+      "offset": 23122,
       "length": 19,
       "value": "\"appsflyer_dev_key\""
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/Core\/Config\/SdkConfig.swift",
       "kind": "StringLiteral",
-      "offset": 21065,
+      "offset": 23177,
       "length": 24,
       "value": "\"appsflyer_apple_app_id\""
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/Core\/Config\/SdkConfig.swift",
       "kind": "StringLiteral",
-      "offset": 21121,
+      "offset": 23233,
       "length": 18,
       "value": "\"appsflyer_events\""
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/Core\/Config\/SdkConfig.swift",
       "kind": "StringLiteral",
-      "offset": 21239,
+      "offset": 23351,
       "length": 9,
       "value": "\"sandbox\""
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/Core\/Config\/SdkConfig.swift",
       "kind": "Dictionary",
-      "offset": 21296,
+      "offset": 23408,
       "length": 3,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/Core\/Config\/SdkConfig.swift",
       "kind": "BooleanLiteral",
-      "offset": 21333,
+      "offset": 23445,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/Core\/Config\/SdkConfig.swift",
       "kind": "Array",
-      "offset": 21374,
+      "offset": 23486,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/Core\/Config\/SdkConfig.swift",
       "kind": "Array",
-      "offset": 21542,
+      "offset": 23654,
       "length": 2,
       "value": "[]"
     },
@@ -65816,21 +66349,21 @@
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/Core\/Public\/OegSdkCore.swift",
       "kind": "IntegerLiteral",
-      "offset": 22336,
+      "offset": 22905,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/Core\/Public\/OegSdkCore.swift",
       "kind": "IntegerLiteral",
-      "offset": 32712,
+      "offset": 33336,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/Core\/Public\/OegSdkCore.swift",
       "kind": "StringLiteral",
-      "offset": 34316,
+      "offset": 34940,
       "length": 20,
       "value": "\"OEGConfigDidUpdate\""
     },
@@ -66033,49 +66566,49 @@
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/Core\/Validation\/Domain\/OEGValidator.swift",
       "kind": "IntegerLiteral",
-      "offset": 2612,
+      "offset": 2663,
       "length": 1,
       "value": "6"
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/Core\/Validation\/Domain\/OEGValidator.swift",
       "kind": "IntegerLiteral",
-      "offset": 2701,
-      "length": 3,
-      "value": "100"
+      "offset": 2764,
+      "length": 2,
+      "value": "40"
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/Core\/Validation\/Domain\/OEGValidator.swift",
       "kind": "IntegerLiteral",
-      "offset": 4789,
+      "offset": 4594,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/Core\/Validation\/Domain\/OEGValidator.swift",
       "kind": "IntegerLiteral",
-      "offset": 4895,
+      "offset": 4700,
       "length": 3,
       "value": "100"
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/Core\/Validation\/Domain\/OEGValidator.swift",
       "kind": "StringLiteral",
-      "offset": 6014,
+      "offset": 5819,
       "length": 44,
       "value": "\"^[^\\s@]{1,64}@[^\\s@.]+(?:\\.[^\\s@.]+)+$\""
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/Core\/Validation\/Domain\/OEGValidator.swift",
       "kind": "StringLiteral",
-      "offset": 7322,
+      "offset": 7127,
       "length": 17,
       "value": "\"^\\+?\\d{7,15}$\""
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/Core\/Validation\/Domain\/OEGValidator.swift",
       "kind": "IntegerLiteral",
-      "offset": 8709,
+      "offset": 8514,
       "length": 3,
       "value": "200"
     },
@@ -67468,322 +68001,196 @@
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Auth\/Views\/LoginSwiftUIView.swift",
       "kind": "StringLiteral",
-      "offset": 490,
-      "length": 8,
-      "value": "\"0B0B0E\""
-    },
-    {
-      "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Auth\/Views\/LoginSwiftUIView.swift",
-      "kind": "StringLiteral",
-      "offset": 536,
-      "length": 8,
-      "value": "\"0C0C10\""
-    },
-    {
-      "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Auth\/Views\/LoginSwiftUIView.swift",
-      "kind": "StringLiteral",
-      "offset": 586,
-      "length": 8,
-      "value": "\"101014\""
-    },
-    {
-      "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Auth\/Views\/LoginSwiftUIView.swift",
-      "kind": "StringLiteral",
-      "offset": 639,
-      "length": 8,
-      "value": "\"17171D\""
-    },
-    {
-      "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Auth\/Views\/LoginSwiftUIView.swift",
-      "kind": "StringLiteral",
-      "offset": 686,
-      "length": 8,
-      "value": "\"2A2A33\""
-    },
-    {
-      "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Auth\/Views\/LoginSwiftUIView.swift",
-      "kind": "StringLiteral",
-      "offset": 736,
-      "length": 8,
-      "value": "\"23232B\""
-    },
-    {
-      "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Auth\/Views\/LoginSwiftUIView.swift",
-      "kind": "StringLiteral",
-      "offset": 786,
-      "length": 8,
-      "value": "\"3A4A6B\""
-    },
-    {
-      "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Auth\/Views\/LoginSwiftUIView.swift",
-      "kind": "StringLiteral",
-      "offset": 834,
-      "length": 8,
-      "value": "\"1D64F2\""
-    },
-    {
-      "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Auth\/Views\/LoginSwiftUIView.swift",
-      "kind": "StringLiteral",
-      "offset": 887,
-      "length": 8,
-      "value": "\"4C8CFF\""
-    },
-    {
-      "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Auth\/Views\/LoginSwiftUIView.swift",
-      "kind": "StringLiteral",
-      "offset": 975,
-      "length": 8,
-      "value": "\"E7E8ED\""
-    },
-    {
-      "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Auth\/Views\/LoginSwiftUIView.swift",
-      "kind": "StringLiteral",
-      "offset": 1023,
-      "length": 8,
-      "value": "\"A9AEBE\""
-    },
-    {
-      "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Auth\/Views\/LoginSwiftUIView.swift",
-      "kind": "StringLiteral",
-      "offset": 1071,
-      "length": 8,
-      "value": "\"8B8FA0\""
-    },
-    {
-      "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Auth\/Views\/LoginSwiftUIView.swift",
-      "kind": "StringLiteral",
-      "offset": 1118,
-      "length": 8,
-      "value": "\"6A6F80\""
-    },
-    {
-      "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Auth\/Views\/LoginSwiftUIView.swift",
-      "kind": "StringLiteral",
-      "offset": 1164,
-      "length": 8,
-      "value": "\"28C76F\""
-    },
-    {
-      "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Auth\/Views\/LoginSwiftUIView.swift",
-      "kind": "StringLiteral",
-      "offset": 1209,
-      "length": 8,
-      "value": "\"E5484D\""
-    },
-    {
-      "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Auth\/Views\/LoginSwiftUIView.swift",
-      "kind": "StringLiteral",
-      "offset": 1258,
-      "length": 8,
-      "value": "\"FF9B9E\""
-    },
-    {
-      "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Auth\/Views\/LoginSwiftUIView.swift",
-      "kind": "StringLiteral",
-      "offset": 1305,
-      "length": 8,
-      "value": "\"201012\""
-    },
-    {
-      "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Auth\/Views\/LoginSwiftUIView.swift",
-      "kind": "StringLiteral",
-      "offset": 1356,
-      "length": 8,
-      "value": "\"5A2327\""
-    },
-    {
-      "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Auth\/Views\/LoginSwiftUIView.swift",
-      "kind": "StringLiteral",
-      "offset": 2864,
+      "offset": 1775,
       "length": 33,
       "value": "\"https:\/\/alogame.vn\/privacy.html\""
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Auth\/Views\/LoginSwiftUIView.swift",
       "kind": "StringLiteral",
-      "offset": 2942,
+      "offset": 1853,
       "length": 50,
       "value": "\"https:\/\/alogame.vn\/policy.html#5-muc-dich-co-ban\""
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Auth\/Views\/LoginSwiftUIView.swift",
       "kind": "StringLiteral",
-      "offset": 3040,
+      "offset": 1951,
       "length": 52,
       "value": "\"https:\/\/alogame.vn\/policy.html#5-muc-dich-tuy-chon\""
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Auth\/Views\/LoginSwiftUIView.swift",
       "kind": "BooleanLiteral",
-      "offset": 6883,
+      "offset": 5958,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Auth\/Views\/LoginSwiftUIView.swift",
       "kind": "BooleanLiteral",
-      "offset": 7104,
+      "offset": 6179,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Auth\/Views\/LoginSwiftUIView.swift",
       "kind": "StringLiteral",
-      "offset": 7243,
+      "offset": 6318,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Auth\/Views\/LoginSwiftUIView.swift",
       "kind": "BooleanLiteral",
-      "offset": 7289,
+      "offset": 6364,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Auth\/Views\/LoginSwiftUIView.swift",
       "kind": "StringLiteral",
-      "offset": 7556,
+      "offset": 6631,
       "length": 12,
       "value": "\"btn_google\""
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Auth\/Views\/LoginSwiftUIView.swift",
       "kind": "StringLiteral",
-      "offset": 7624,
+      "offset": 6699,
       "length": 8,
       "value": "\"btn_fb\""
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Auth\/Views\/LoginSwiftUIView.swift",
       "kind": "StringLiteral",
-      "offset": 7685,
+      "offset": 6760,
       "length": 11,
       "value": "\"btn_apple\""
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Auth\/Views\/LoginSwiftUIView.swift",
       "kind": "StringLiteral",
-      "offset": 7750,
+      "offset": 6825,
       "length": 12,
       "value": "\"btn_tiktok\""
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Auth\/Views\/LoginSwiftUIView.swift",
       "kind": "StringLiteral",
-      "offset": 7822,
+      "offset": 6897,
       "length": 16,
       "value": "\"banner_18_over\""
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Auth\/Views\/LoginSwiftUIView.swift",
       "kind": "BooleanLiteral",
-      "offset": 7946,
+      "offset": 7021,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Auth\/Views\/LoginSwiftUIView.swift",
       "kind": "BooleanLiteral",
-      "offset": 7992,
+      "offset": 7067,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Auth\/Views\/LoginSwiftUIView.swift",
       "kind": "BooleanLiteral",
-      "offset": 8036,
+      "offset": 7111,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Auth\/Views\/LoginSwiftUIView.swift",
       "kind": "BooleanLiteral",
-      "offset": 24309,
+      "offset": 23296,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Auth\/Views\/LoginSwiftUIView.swift",
       "kind": "StringLiteral",
-      "offset": 28743,
+      "offset": 27710,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Auth\/Views\/LoginSwiftUIView.swift",
       "kind": "BooleanLiteral",
-      "offset": 28796,
+      "offset": 27763,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Auth\/Views\/LoginSwiftUIView.swift",
       "kind": "BooleanLiteral",
-      "offset": 28841,
+      "offset": 27808,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Auth\/Views\/LoginSwiftUIView.swift",
       "kind": "BooleanLiteral",
-      "offset": 29042,
+      "offset": 28009,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Auth\/Views\/LoginViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 338,
+      "offset": 481,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Auth\/Views\/LoginViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 559,
+      "offset": 702,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Auth\/Views\/LoginViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 596,
+      "offset": 739,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Auth\/Views\/LoginViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 642,
+      "offset": 785,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Auth\/Views\/LoginViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 774,
+      "offset": 917,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Auth\/Views\/ProfileSwiftUIView.swift",
       "kind": "BooleanLiteral",
-      "offset": 4075,
+      "offset": 4092,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Auth\/Views\/ProfileSwiftUIView.swift",
       "kind": "BooleanLiteral",
-      "offset": 4110,
+      "offset": 4127,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Auth\/Views\/ProfileViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 305,
+      "offset": 448,
       "length": 5,
       "value": "false"
     },
@@ -67972,7 +68379,7 @@
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Auth\/Views\/UpdateProfileViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 430,
+      "offset": 573,
       "length": 5,
       "value": "false"
     },
@@ -68007,504 +68414,378 @@
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Common\/Components.swift",
       "kind": "StringLiteral",
-      "offset": 881,
-      "length": 16,
-      "value": "\"logo_oeg_login\""
-    },
-    {
-      "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Common\/Components.swift",
-      "kind": "StringLiteral",
-      "offset": 950,
+      "offset": 937,
       "length": 11,
       "value": "\"btn_close\""
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Common\/Components.swift",
       "kind": "StringLiteral",
-      "offset": 1019,
+      "offset": 1006,
       "length": 16,
       "value": "\"banner_18_over\""
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Common\/Components.swift",
       "kind": "StringLiteral",
-      "offset": 1094,
+      "offset": 1081,
       "length": 19,
       "value": "\"banner_18_over_lp\""
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Common\/Components.swift",
       "kind": "BooleanLiteral",
-      "offset": 6181,
+      "offset": 6169,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Common\/Components.swift",
       "kind": "BooleanLiteral",
-      "offset": 9914,
+      "offset": 9902,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Common\/Components.swift",
       "kind": "BooleanLiteral",
-      "offset": 12375,
+      "offset": 12363,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Common\/Components.swift",
       "kind": "BooleanLiteral",
-      "offset": 12409,
+      "offset": 12397,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Common\/Components.swift",
       "kind": "BooleanLiteral",
-      "offset": 12442,
+      "offset": 12430,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Common\/Components.swift",
       "kind": "BooleanLiteral",
-      "offset": 12476,
+      "offset": 12464,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Common\/Components.swift",
       "kind": "BooleanLiteral",
-      "offset": 12509,
+      "offset": 12497,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Common\/Components.swift",
       "kind": "BooleanLiteral",
-      "offset": 16214,
+      "offset": 16202,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Common\/Components.swift",
       "kind": "BooleanLiteral",
-      "offset": 19697,
+      "offset": 19685,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Common\/Components.swift",
       "kind": "IntegerLiteral",
-      "offset": 24275,
+      "offset": 24263,
       "length": 1,
       "value": "6"
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Common\/DesignTokens.swift",
-      "kind": "FloatLiteral",
-      "offset": 1449,
-      "length": 4,
-      "value": "0.62"
-    },
-    {
-      "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Common\/DesignTokens.swift",
       "kind": "StringLiteral",
-      "offset": 1537,
-      "length": 8,
-      "value": "\"1A1A1A\""
-    },
-    {
-      "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Common\/DesignTokens.swift",
-      "kind": "StringLiteral",
-      "offset": 1630,
-      "length": 8,
-      "value": "\"252525\""
-    },
-    {
-      "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Common\/DesignTokens.swift",
-      "kind": "StringLiteral",
-      "offset": 1748,
-      "length": 8,
-      "value": "\"1A1A1A\""
-    },
-    {
-      "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Common\/DesignTokens.swift",
-      "kind": "StringLiteral",
-      "offset": 1808,
-      "length": 8,
-      "value": "\"1E1E1E\""
-    },
-    {
-      "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Common\/DesignTokens.swift",
-      "kind": "StringLiteral",
-      "offset": 1870,
-      "length": 8,
-      "value": "\"252525\""
-    },
-    {
-      "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Common\/DesignTokens.swift",
-      "kind": "StringLiteral",
-      "offset": 1929,
-      "length": 8,
-      "value": "\"2A2A2A\""
-    },
-    {
-      "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Common\/DesignTokens.swift",
-      "kind": "StringLiteral",
-      "offset": 1982,
-      "length": 8,
-      "value": "\"333333\""
-    },
-    {
-      "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Common\/DesignTokens.swift",
-      "kind": "StringLiteral",
-      "offset": 2034,
+      "offset": 2668,
       "length": 8,
       "value": "\"0066FF\""
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Common\/DesignTokens.swift",
       "kind": "StringLiteral",
-      "offset": 2144,
-      "length": 8,
-      "value": "\"333333\""
-    },
-    {
-      "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Common\/DesignTokens.swift",
-      "kind": "StringLiteral",
-      "offset": 2232,
-      "length": 8,
-      "value": "\"888888\""
-    },
-    {
-      "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Common\/DesignTokens.swift",
-      "kind": "StringLiteral",
-      "offset": 2340,
+      "offset": 3043,
       "length": 8,
       "value": "\"0066FF\""
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Common\/DesignTokens.swift",
       "kind": "StringLiteral",
-      "offset": 2472,
+      "offset": 4499,
       "length": 8,
-      "value": "\"AAAAAA\""
-    },
-    {
-      "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Common\/DesignTokens.swift",
-      "kind": "StringLiteral",
-      "offset": 2526,
-      "length": 8,
-      "value": "\"0066FF\""
-    },
-    {
-      "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Common\/DesignTokens.swift",
-      "kind": "StringLiteral",
-      "offset": 2604,
-      "length": 8,
-      "value": "\"FF3B30\""
-    },
-    {
-      "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Common\/DesignTokens.swift",
-      "kind": "StringLiteral",
-      "offset": 2657,
-      "length": 8,
-      "value": "\"34C759\""
-    },
-    {
-      "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Common\/DesignTokens.swift",
-      "kind": "StringLiteral",
-      "offset": 2710,
-      "length": 8,
-      "value": "\"FF9500\""
-    },
-    {
-      "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Common\/DesignTokens.swift",
-      "kind": "StringLiteral",
-      "offset": 2868,
-      "length": 8,
-      "value": "\"201012\""
-    },
-    {
-      "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Common\/DesignTokens.swift",
-      "kind": "StringLiteral",
-      "offset": 2918,
-      "length": 8,
-      "value": "\"5A2327\""
-    },
-    {
-      "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Common\/DesignTokens.swift",
-      "kind": "StringLiteral",
-      "offset": 2966,
-      "length": 8,
-      "value": "\"FF9B9E\""
+      "value": "\"B4460B\""
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Common\/DesignTokens.swift",
       "kind": "IntegerLiteral",
-      "offset": 3146,
+      "offset": 5255,
       "length": 1,
       "value": "8"
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Common\/DesignTokens.swift",
       "kind": "IntegerLiteral",
-      "offset": 3200,
+      "offset": 5309,
       "length": 2,
       "value": "12"
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Common\/DesignTokens.swift",
       "kind": "IntegerLiteral",
-      "offset": 3254,
+      "offset": 5363,
       "length": 2,
       "value": "20"
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Common\/DesignTokens.swift",
       "kind": "IntegerLiteral",
-      "offset": 3316,
+      "offset": 5425,
       "length": 2,
       "value": "50"
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Common\/DesignTokens.swift",
       "kind": "IntegerLiteral",
-      "offset": 3366,
+      "offset": 5475,
       "length": 2,
       "value": "16"
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Common\/DesignTokens.swift",
       "kind": "IntegerLiteral",
-      "offset": 3426,
+      "offset": 5535,
       "length": 2,
       "value": "24"
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Common\/DesignTokens.swift",
       "kind": "IntegerLiteral",
-      "offset": 3473,
+      "offset": 5582,
       "length": 2,
       "value": "30"
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Common\/DesignTokens.swift",
       "kind": "IntegerLiteral",
-      "offset": 3519,
+      "offset": 5628,
       "length": 2,
       "value": "40"
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Common\/DesignTokens.swift",
       "kind": "IntegerLiteral",
-      "offset": 3590,
+      "offset": 5699,
       "length": 2,
       "value": "24"
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Common\/DesignTokens.swift",
       "kind": "IntegerLiteral",
-      "offset": 3637,
+      "offset": 5746,
       "length": 3,
       "value": "350"
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Common\/DesignTokens.swift",
       "kind": "IntegerLiteral",
-      "offset": 3687,
+      "offset": 5796,
       "length": 3,
       "value": "420"
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Common\/DesignTokens.swift",
       "kind": "IntegerLiteral",
-      "offset": 3739,
+      "offset": 5848,
       "length": 3,
       "value": "600"
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Common\/DesignTokens.swift",
       "kind": "FloatLiteral",
-      "offset": 3796,
+      "offset": 5905,
       "length": 4,
       "value": "0.86"
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Common\/DesignTokens.swift",
       "kind": "IntegerLiteral",
-      "offset": 3861,
+      "offset": 5970,
       "length": 2,
       "value": "50"
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Common\/DesignTokens.swift",
       "kind": "IntegerLiteral",
-      "offset": 3909,
+      "offset": 6018,
       "length": 2,
       "value": "80"
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Common\/DesignTokens.swift",
       "kind": "IntegerLiteral",
-      "offset": 3971,
+      "offset": 6080,
       "length": 1,
       "value": "4"
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Common\/DesignTokens.swift",
       "kind": "IntegerLiteral",
-      "offset": 4015,
+      "offset": 6124,
       "length": 1,
       "value": "8"
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Common\/DesignTokens.swift",
       "kind": "IntegerLiteral",
-      "offset": 4059,
+      "offset": 6168,
       "length": 2,
       "value": "12"
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Common\/DesignTokens.swift",
       "kind": "IntegerLiteral",
-      "offset": 4104,
+      "offset": 6213,
       "length": 2,
       "value": "16"
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Common\/DesignTokens.swift",
       "kind": "IntegerLiteral",
-      "offset": 4150,
+      "offset": 6259,
       "length": 2,
       "value": "20"
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Common\/DesignTokens.swift",
       "kind": "IntegerLiteral",
-      "offset": 4197,
+      "offset": 6306,
       "length": 2,
       "value": "24"
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Common\/DesignTokens.swift",
       "kind": "IntegerLiteral",
-      "offset": 4248,
+      "offset": 6357,
       "length": 2,
       "value": "40"
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Common\/DesignTokens.swift",
       "kind": "IntegerLiteral",
-      "offset": 4304,
+      "offset": 6413,
       "length": 1,
       "value": "8"
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Common\/DesignTokens.swift",
       "kind": "IntegerLiteral",
-      "offset": 4364,
+      "offset": 6473,
       "length": 2,
       "value": "12"
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Common\/DesignTokens.swift",
       "kind": "IntegerLiteral",
-      "offset": 4418,
+      "offset": 6527,
       "length": 2,
       "value": "16"
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Common\/DesignTokens.swift",
       "kind": "IntegerLiteral",
-      "offset": 4474,
+      "offset": 6583,
       "length": 2,
       "value": "18"
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Common\/DesignTokens.swift",
       "kind": "IntegerLiteral",
-      "offset": 4534,
+      "offset": 6643,
       "length": 2,
       "value": "30"
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Common\/DesignTokens.swift",
       "kind": "IntegerLiteral",
-      "offset": 4616,
+      "offset": 6725,
       "length": 3,
       "value": "200"
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Common\/DesignTokens.swift",
       "kind": "FloatLiteral",
-      "offset": 4690,
+      "offset": 6799,
       "length": 3,
       "value": "1.5"
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Common\/DesignTokens.swift",
       "kind": "FloatLiteral",
-      "offset": 4748,
+      "offset": 6857,
       "length": 3,
       "value": "0.5"
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Common\/DesignTokens.swift",
       "kind": "IntegerLiteral",
-      "offset": 4988,
+      "offset": 7097,
       "length": 2,
       "value": "14"
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Common\/DesignTokens.swift",
       "kind": "IntegerLiteral",
-      "offset": 5088,
+      "offset": 7197,
       "length": 2,
       "value": "14"
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Common\/DesignTokens.swift",
       "kind": "IntegerLiteral",
-      "offset": 5217,
+      "offset": 7326,
       "length": 2,
       "value": "16"
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Common\/DesignTokens.swift",
       "kind": "IntegerLiteral",
-      "offset": 5272,
+      "offset": 7381,
       "length": 2,
       "value": "16"
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Common\/DesignTokens.swift",
       "kind": "IntegerLiteral",
-      "offset": 5400,
+      "offset": 7509,
       "length": 2,
       "value": "18"
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Common\/DesignTokens.swift",
       "kind": "IntegerLiteral",
-      "offset": 5516,
+      "offset": 7625,
       "length": 2,
       "value": "20"
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Common\/DesignTokens.swift",
       "kind": "IntegerLiteral",
-      "offset": 5620,
+      "offset": 7729,
       "length": 2,
       "value": "24"
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Common\/DesignTokens.swift",
       "kind": "IntegerLiteral",
-      "offset": 5747,
+      "offset": 7856,
       "length": 2,
       "value": "32"
     },
@@ -68542,6 +68823,62 @@
       "offset": 387,
       "length": 18,
       "value": "\"oeg_sdk_language\""
+    },
+    {
+      "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Common\/OEGTheme.swift",
+      "kind": "StringLiteral",
+      "offset": 5378,
+      "length": 8,
+      "value": "\"1D64F2\""
+    },
+    {
+      "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Common\/OEGTheme.swift",
+      "kind": "StringLiteral",
+      "offset": 5431,
+      "length": 8,
+      "value": "\"4C8CFF\""
+    },
+    {
+      "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Common\/OEGTheme.swift",
+      "kind": "StringLiteral",
+      "offset": 6075,
+      "length": 8,
+      "value": "\"E5484D\""
+    },
+    {
+      "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Common\/OEGTheme.swift",
+      "kind": "FloatLiteral",
+      "offset": 7427,
+      "length": 3,
+      "value": "0.6"
+    },
+    {
+      "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Common\/OEGTheme.swift",
+      "kind": "FloatLiteral",
+      "offset": 9013,
+      "length": 4,
+      "value": "0.11"
+    },
+    {
+      "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Common\/OEGTheme.swift",
+      "kind": "FloatLiteral",
+      "offset": 9026,
+      "length": 4,
+      "value": "0.39"
+    },
+    {
+      "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Common\/OEGTheme.swift",
+      "kind": "FloatLiteral",
+      "offset": 9038,
+      "length": 4,
+      "value": "0.95"
+    },
+    {
+      "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Common\/OEGTheme.swift",
+      "kind": "IntegerLiteral",
+      "offset": 9051,
+      "length": 1,
+      "value": "1"
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Common\/OEGToast.swift",
@@ -68609,252 +68946,259 @@
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Dashboard\/FloatingBubbleManager.swift",
       "kind": "FloatLiteral",
-      "offset": 8331,
+      "offset": 8400,
       "length": 4,
       "value": "44.0"
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Dashboard\/FloatingBubbleManager.swift",
       "kind": "FloatLiteral",
-      "offset": 8370,
+      "offset": 8439,
       "length": 4,
       "value": "16.0"
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Dashboard\/FloatingBubbleManager.swift",
       "kind": "FloatLiteral",
-      "offset": 8415,
+      "offset": 8484,
       "length": 4,
       "value": "64.0"
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Dashboard\/FloatingBubbleManager.swift",
       "kind": "IntegerLiteral",
-      "offset": 8565,
+      "offset": 8634,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Dashboard\/FloatingBubbleManager.swift",
       "kind": "IntegerLiteral",
-      "offset": 8571,
+      "offset": 8640,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Dashboard\/FloatingBubbleManager.swift",
       "kind": "FloatLiteral",
-      "offset": 8679,
+      "offset": 8748,
       "length": 3,
       "value": "0.6"
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Dashboard\/FloatingBubbleManager.swift",
       "kind": "IntegerLiteral",
-      "offset": 8730,
+      "offset": 8799,
       "length": 1,
       "value": "2"
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Dashboard\/FloatingBubbleManager.swift",
       "kind": "BooleanLiteral",
-      "offset": 8753,
+      "offset": 8822,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Dashboard\/FloatingBubbleManager.swift",
       "kind": "BooleanLiteral",
-      "offset": 8795,
+      "offset": 8864,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Dashboard\/FloatingBubbleManager.swift",
       "kind": "StringLiteral",
-      "offset": 8859,
+      "offset": 8928,
       "length": 5,
       "value": "\"✕\""
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Dashboard\/FloatingBubbleManager.swift",
       "kind": "IntegerLiteral",
-      "offset": 8931,
+      "offset": 9000,
       "length": 2,
       "value": "24"
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Dashboard\/FloatingBubbleManager.swift",
       "kind": "IntegerLiteral",
-      "offset": 9206,
+      "offset": 9275,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Dashboard\/FloatingBubbleManager.swift",
       "kind": "IntegerLiteral",
-      "offset": 9212,
+      "offset": 9281,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Dashboard\/FloatingBubbleManager.swift",
       "kind": "StringLiteral",
-      "offset": 9443,
+      "offset": 9512,
       "length": 20,
       "value": "\"ic_floating_bubble\""
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Dashboard\/FloatingBubbleManager.swift",
       "kind": "StringLiteral",
-      "offset": 9566,
+      "offset": 9654,
+      "length": 22,
+      "value": "\"logo_oeg_login_black\""
+    },
+    {
+      "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Dashboard\/FloatingBubbleManager.swift",
+      "kind": "StringLiteral",
+      "offset": 9679,
       "length": 16,
       "value": "\"logo_oeg_login\""
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Dashboard\/FloatingBubbleManager.swift",
       "kind": "StringLiteral",
-      "offset": 9694,
+      "offset": 9807,
       "length": 21,
       "value": "\"gamecontroller.fill\""
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Dashboard\/FloatingBubbleManager.swift",
       "kind": "IntegerLiteral",
-      "offset": 10192,
+      "offset": 10305,
       "length": 1,
       "value": "2"
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Dashboard\/FloatingBubbleManager.swift",
       "kind": "BooleanLiteral",
-      "offset": 10228,
+      "offset": 10341,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Dashboard\/FloatingBubbleManager.swift",
       "kind": "FloatLiteral",
-      "offset": 10265,
+      "offset": 10378,
       "length": 3,
       "value": "1.5"
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Dashboard\/FloatingBubbleManager.swift",
       "kind": "IntegerLiteral",
-      "offset": 10314,
+      "offset": 10427,
       "length": 4,
       "value": "0x33"
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Dashboard\/FloatingBubbleManager.swift",
       "kind": "FloatLiteral",
-      "offset": 10321,
+      "offset": 10434,
       "length": 5,
       "value": "255.0"
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Dashboard\/FloatingBubbleManager.swift",
       "kind": "IntegerLiteral",
-      "offset": 10375,
+      "offset": 10488,
       "length": 4,
       "value": "0x33"
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Dashboard\/FloatingBubbleManager.swift",
       "kind": "FloatLiteral",
-      "offset": 10382,
+      "offset": 10495,
       "length": 5,
       "value": "255.0"
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Dashboard\/FloatingBubbleManager.swift",
       "kind": "IntegerLiteral",
-      "offset": 10435,
+      "offset": 10548,
       "length": 4,
       "value": "0x33"
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Dashboard\/FloatingBubbleManager.swift",
       "kind": "FloatLiteral",
-      "offset": 10442,
+      "offset": 10555,
       "length": 5,
       "value": "255.0"
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Dashboard\/FloatingBubbleManager.swift",
       "kind": "FloatLiteral",
-      "offset": 10496,
+      "offset": 10609,
       "length": 3,
       "value": "1.0"
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Dashboard\/FloatingBubbleManager.swift",
       "kind": "IntegerLiteral",
-      "offset": 10630,
+      "offset": 10743,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Dashboard\/FloatingBubbleManager.swift",
       "kind": "IntegerLiteral",
-      "offset": 10636,
+      "offset": 10749,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Dashboard\/FloatingBubbleManager.swift",
       "kind": "IntegerLiteral",
-      "offset": 10881,
+      "offset": 10994,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Dashboard\/FloatingBubbleManager.swift",
       "kind": "IntegerLiteral",
-      "offset": 10892,
+      "offset": 11005,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Dashboard\/FloatingBubbleManager.swift",
       "kind": "IntegerLiteral",
-      "offset": 10929,
+      "offset": 11042,
       "length": 1,
       "value": "2"
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Dashboard\/FloatingBubbleManager.swift",
       "kind": "FloatLiteral",
-      "offset": 10966,
+      "offset": 11079,
       "length": 4,
       "value": "0.15"
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Dashboard\/FloatingBubbleManager.swift",
       "kind": "BooleanLiteral",
-      "offset": 16532,
+      "offset": 16645,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Dashboard\/FloatingBubbleManager.swift",
       "kind": "StringLiteral",
-      "offset": 16672,
+      "offset": 16785,
       "length": 8,
       "value": "\"square\""
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Dashboard\/FloatingBubbleManager.swift",
       "kind": "StringLiteral",
-      "offset": 16738,
+      "offset": 16851,
       "length": 23,
       "value": "\"checkmark.square.fill\""
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Dashboard\/FloatingBubbleManager.swift",
       "kind": "BooleanLiteral",
-      "offset": 16867,
+      "offset": 16988,
       "length": 5,
       "value": "false"
     },
@@ -68903,315 +69247,315 @@
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Public\/OEGManager.swift",
       "kind": "StringLiteral",
-      "offset": 22403,
+      "offset": 22483,
       "length": 15,
       "value": "\"FacebookAppID\""
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Public\/OEGManager.swift",
       "kind": "StringLiteral",
-      "offset": 22510,
+      "offset": 22590,
       "length": 23,
       "value": "\"FBSDKCoreKit.Settings\""
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Public\/OEGManager.swift",
       "kind": "Array",
-      "offset": 22702,
+      "offset": 22782,
       "length": 28,
       "value": "[\"shared\", \"sharedSettings\"]"
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Public\/OEGManager.swift",
       "kind": "StringLiteral",
-      "offset": 23180,
+      "offset": 23260,
       "length": 11,
       "value": "\"setAppID:\""
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Public\/OEGManager.swift",
       "kind": "StringLiteral",
-      "offset": 23410,
+      "offset": 23490,
       "length": 21,
       "value": "\"FacebookClientToken\""
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Public\/OEGManager.swift",
       "kind": "StringLiteral",
-      "offset": 23552,
+      "offset": 23632,
       "length": 17,
       "value": "\"setClientToken:\""
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Public\/OEGManager.swift",
       "kind": "StringLiteral",
-      "offset": 24027,
+      "offset": 24107,
       "length": 17,
       "value": "\"TikTokClientKey\""
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Public\/OEGManager.swift",
       "kind": "StringLiteral",
-      "offset": 24138,
+      "offset": 24218,
       "length": 34,
       "value": "\"TikTokOpenSDKApplicationDelegate\""
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Public\/OEGManager.swift",
       "kind": "Array",
-      "offset": 24268,
+      "offset": 24348,
       "length": 28,
       "value": "[\"sharedInstance\", \"shared\"]"
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Public\/OEGManager.swift",
       "kind": "StringLiteral",
-      "offset": 24671,
+      "offset": 24751,
       "length": 44,
       "value": "\"application:didFinishLaunchingWithOptions:\""
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Public\/OEGManager.swift",
       "kind": "StringLiteral",
-      "offset": 25181,
+      "offset": 25261,
       "length": 50,
       "value": "\"TikTok SDK initialized (TTKSDKAuthRequest found)\""
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Public\/OEGManager.swift",
       "kind": "StringLiteral",
-      "offset": 25397,
+      "offset": 25477,
       "length": 19,
       "value": "\"TTKSDKAuthRequest\""
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Public\/OEGManager.swift",
       "kind": "StringLiteral",
-      "offset": 25466,
+      "offset": 25546,
       "length": 74,
       "value": "\"TikTok SDK: TTKSDKAuthRequest not found — SDK may have renamed classes\""
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Public\/OEGManager.swift",
       "kind": "Array",
-      "offset": 25750,
+      "offset": 25830,
       "length": 64,
       "value": "[\"FBSDKCoreKit.ApplicationDelegate\", \"FBSDKApplicationDelegate\"]"
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Public\/OEGManager.swift",
       "kind": "Array",
-      "offset": 26095,
+      "offset": 26175,
       "length": 28,
       "value": "[\"shared\", \"sharedInstance\"]"
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Public\/OEGManager.swift",
       "kind": "StringLiteral",
-      "offset": 26485,
+      "offset": 26565,
       "length": 44,
       "value": "\"application:didFinishLaunchingWithOptions:\""
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Public\/OEGManager.swift",
       "kind": "StringLiteral",
-      "offset": 28699,
+      "offset": 28779,
       "length": 34,
       "value": "\"FBSDKCoreKit.ApplicationDelegate\""
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Public\/OEGManager.swift",
       "kind": "StringLiteral",
-      "offset": 28816,
+      "offset": 28896,
       "length": 8,
       "value": "\"shared\""
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Public\/OEGManager.swift",
       "kind": "StringLiteral",
-      "offset": 28898,
+      "offset": 28978,
       "length": 8,
       "value": "\"shared\""
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Public\/OEGManager.swift",
       "kind": "StringLiteral",
-      "offset": 29054,
+      "offset": 29134,
       "length": 30,
       "value": "\"application:openURL:options:\""
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Public\/OEGManager.swift",
       "kind": "BooleanLiteral",
-      "offset": 29483,
+      "offset": 29563,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Public\/OEGManager.swift",
       "kind": "StringLiteral",
-      "offset": 29660,
+      "offset": 29740,
       "length": 51,
       "value": "\"application:openURL:sourceApplication:annotation:\""
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Public\/OEGManager.swift",
       "kind": "BooleanLiteral",
-      "offset": 30174,
+      "offset": 30254,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Public\/OEGManager.swift",
       "kind": "BooleanLiteral",
-      "offset": 30369,
+      "offset": 30449,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Public\/OEGManager.swift",
       "kind": "StringLiteral",
-      "offset": 31156,
+      "offset": 31236,
       "length": 58,
       "value": "\"TikTok URL scheme callback handled by TikTokSignInHelper\""
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Public\/OEGManager.swift",
       "kind": "BooleanLiteral",
-      "offset": 31255,
+      "offset": 31335,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Public\/OEGManager.swift",
       "kind": "StringLiteral",
-      "offset": 31487,
+      "offset": 31567,
       "length": 18,
       "value": "\"TTKSDKURLHandler\""
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Public\/OEGManager.swift",
       "kind": "StringLiteral",
-      "offset": 31570,
+      "offset": 31650,
       "length": 16,
       "value": "\"handleOpenURL:\""
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Public\/OEGManager.swift",
       "kind": "Array",
-      "offset": 31839,
+      "offset": 31919,
       "length": 28,
       "value": "[\"sharedInstance\", \"shared\"]"
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Public\/OEGManager.swift",
       "kind": "StringLiteral",
-      "offset": 32535,
+      "offset": 32615,
       "length": 62,
       "value": "\"TTKSDKURLHandler instance.handleOpenURL returned: \""
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Public\/OEGManager.swift",
       "kind": "StringLiteral",
-      "offset": 32596,
+      "offset": 32676,
       "length": 22,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Public\/OEGManager.swift",
       "kind": "BooleanLiteral",
-      "offset": 32655,
+      "offset": 32735,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Public\/OEGManager.swift",
       "kind": "StringLiteral",
-      "offset": 33018,
+      "offset": 33098,
       "length": 59,
       "value": "\"TTKSDKURLHandler class.handleOpenURL returned: \""
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Public\/OEGManager.swift",
       "kind": "StringLiteral",
-      "offset": 33076,
+      "offset": 33156,
       "length": 22,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Public\/OEGManager.swift",
       "kind": "BooleanLiteral",
-      "offset": 33135,
+      "offset": 33215,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Public\/OEGManager.swift",
       "kind": "BooleanLiteral",
-      "offset": 33182,
+      "offset": 33262,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Public\/OEGManager.swift",
       "kind": "BooleanLiteral",
-      "offset": 33637,
+      "offset": 33717,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Public\/OEGManager.swift",
       "kind": "StringLiteral",
-      "offset": 34096,
+      "offset": 34176,
       "length": 18,
       "value": "\"TTKSDKURLHandler\""
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Public\/OEGManager.swift",
       "kind": "Array",
-      "offset": 34211,
+      "offset": 34291,
       "length": 28,
       "value": "[\"sharedInstance\", \"shared\"]"
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Public\/OEGManager.swift",
       "kind": "StringLiteral",
-      "offset": 34624,
+      "offset": 34704,
       "length": 16,
       "value": "\"handleOpenURL:\""
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Public\/OEGManager.swift",
       "kind": "BooleanLiteral",
-      "offset": 35034,
+      "offset": 35114,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Public\/OEGManager.swift",
       "kind": "BooleanLiteral",
-      "offset": 35323,
+      "offset": 35403,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Public\/OEGManager.swift",
       "kind": "BooleanLiteral",
-      "offset": 35354,
+      "offset": 35434,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Public\/OEGManager.swift",
       "kind": "StringLiteral",
-      "offset": 67220,
+      "offset": 67785,
       "length": 26,
       "value": "\"OEGSDKWillPresentLoginUI\""
     },
     {
       "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/Sources\/OegSdkV2\/UI\/Public\/OEGManager.swift",
       "kind": "StringLiteral",
-      "offset": 67307,
+      "offset": 67872,
       "length": 25,
       "value": "\"OEGSDKDidDismissLoginUI\""
     },
@@ -69382,6 +69726,13 @@
       "offset": 3976,
       "length": 16,
       "value": "\"logo_oeg_login\""
+    },
+    {
+      "filePath": "\/Users\/thohd\/Dev\/OEG-Workspace\/Workspace\/v2\/ios\/.build\/xcframework-build\/derived-device\/Build\/Intermediates.noindex\/ArchiveIntermediates\/OegSdkV2\/IntermediateBuildFilesPath\/OegSdkV2.build\/Release-iphoneos\/OegSdkV2-t.build\/DerivedSources\/GeneratedAssetSymbols.swift",
+      "kind": "StringLiteral",
+      "offset": 4139,
+      "length": 22,
+      "value": "\"logo_oeg_login_black\""
     }
   ]
 }
