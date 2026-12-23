@@ -49,7 +49,7 @@ namespace Alogame.SDK.Bridge
                 {
                     ["id"] = "mock-uuid", ["uuid"] = "mock-uuid", ["userId"] = "0",
                     ["username"] = "editor", ["displayName"] = "Editor", ["token"] = "mock-token",
-                    ["isPlayNow"] = false, ["loginType"] = "oeg", ["accountStatus"] = "active",
+                    ["isPlayNow"] = false, ["isNewUser"] = method == "auth.playNow", ["loginType"] = "oeg", ["accountStatus"] = "active",
                 };
             }
             if (method == "payment.queryProducts") return new List<object>();

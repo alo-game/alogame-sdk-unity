@@ -231,7 +231,7 @@ public class OEGBridge: NSObject {
         Task { @MainActor in
             do {
                 let user = try await OEGAuth.shared.register(fullname: fullname, username: username, password: pass)
-                self.sendUserSuccess(user, callbackId: callbackId)
+                self.sendUserSuccess(user, isNewUser: true, callbackId: callbackId)
             } catch let e as NSError {
                 self.sendError(callbackId: callbackId, code: e.code, message: e.localizedDescription)
             } catch {
@@ -245,15 +245,9 @@ public class OEGBridge: NSObject {
 
     private func handlePlayNow(callbackId: String) {
 #if canImport(OegSdkV2)
-        Task { @MainActor in
-            do {
-                let user = try await OEGAuth.shared.playNow()
-                self.sendUserSuccess(user, callbackId: callbackId)
-            } catch let e as NSError {
-                self.sendError(callbackId: callbackId, code: e.code, message: e.localizedDescription)
-            } catch {
-                self.sendError(callbackId: callbackId, code: 500, message: "Unknown error")
-            }
+        // The callback form: the async one returns only the user, without isNewUser.
+        OEGAuth.shared.playNow { result in
+            self.handleAuthResult(result, callbackId: callbackId)
         }
 #else
         sendSuccess(callbackId: callbackId, data: ["id": "mock-guest", "username": "guest", "token": "mock"])
@@ -486,8 +480,11 @@ public class OEGBridge: NSObject {
                 self.sendError(callbackId: previous, code: 409, message: "Superseded by a newer showLoginUI call")
             }
             self.pendingLoginCallbackId = callbackId
-            OEGManager.sharedManager.showLogin(viewController: nil) { [weak self] type, _, success, error in
-                DispatchQueue.main.async { self?.handleSessionCallback(type: type, success: success, error: error) }
+            OEGManager.sharedManager.showLogin(viewController: nil) { [weak self] type, response, success, error in
+                let isNewUser = (response as? [String: Any])?["isNewUser"] as? Bool ?? false
+                DispatchQueue.main.async {
+                    self?.handleSessionCallback(type: type, success: success, isNewUser: isNewUser, error: error)
+                }
             }
         }
 #else
@@ -499,7 +496,7 @@ public class OEGBridge: NSObject {
     /// See `pendingLoginCallbackId`. `.logout` comes from the dashboard's logout, account
     /// deletion and OEGManager.logout(); a later successful login comes from the login screen
     /// the SDK shows right after those.
-    private func handleSessionCallback(type: OEGActionType, success: Bool, error: NSError?) {
+    private func handleSessionCallback(type: OEGActionType, success: Bool, isNewUser: Bool, error: NSError?) {
         if type == .logout {
             if let pending = pendingLoginCallbackId {
                 pendingLoginCallbackId = nil
@@ -513,9 +510,9 @@ public class OEGBridge: NSObject {
         if success, let user = OEGAuth.shared.currentUser {
             if let pending = pending {
                 pendingLoginCallbackId = nil
-                sendUserSuccess(user, callbackId: pending)
+                sendUserSuccess(user, isNewUser: isNewUser, callbackId: pending)
             } else if loginTypes.contains(type) {
-                sendEvent("auth.loggedIn", data: userDictionary(user))
+                sendEvent("auth.loggedIn", data: userDictionary(user, isNewUser: isNewUser))
             }
         } else if let pending = pending {
             pendingLoginCallbackId = nil
@@ -929,8 +926,8 @@ public class OEGBridge: NSObject {
 #if canImport(OegSdkV2)
     private func handleAuthResult(_ result: AuthResult, callbackId: String) {
         switch result {
-        case .success(let user, _):
-            sendUserSuccess(user, callbackId: callbackId)
+        case .success(let user, let metadata):
+            sendUserSuccess(user, isNewUser: metadata?.isNewUser ?? false, callbackId: callbackId)
         case .error(let code, let message):
             sendError(callbackId: callbackId, code: code, message: message)
         }
@@ -947,11 +944,12 @@ public class OEGBridge: NSObject {
         }
     }
 
-    private func sendUserSuccess(_ user: AuthUser, callbackId: String) {
-        sendSuccess(callbackId: callbackId, data: userDictionary(user))
+    private func sendUserSuccess(_ user: AuthUser, isNewUser: Bool = false, callbackId: String) {
+        sendSuccess(callbackId: callbackId, data: userDictionary(user, isNewUser: isNewUser))
     }
 
-    private func userDictionary(_ user: AuthUser) -> [String: Any] {
+    /// `isNewUser` is true only in the answer to a sign-in that created the account.
+    private func userDictionary(_ user: AuthUser, isNewUser: Bool) -> [String: Any] {
         var userData: [String: Any] = [
             "id":           user.uuid,
             "userId":       user.userId,
@@ -967,6 +965,7 @@ public class OEGBridge: NSObject {
             "emailVerified": user.emailVerified ?? false,
             "phoneVerified": user.phoneVerified ?? false,
             "isPlayNow":    user.isGuest,
+            "isNewUser":    isNewUser,
             "loginType":    user.loginType.rawValue,
             "accountStatus": user.accountStatus ?? "active",
         ]

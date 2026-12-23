@@ -2,6 +2,27 @@
 
 All notable changes to this package are documented here.
 
+## [1.1.2] - 2026-12-23
+
+Ships the native Android SDK **1.6.3** and iOS SDK **1.6.3**.
+
+### Added
+- **`AuthUser.IsNewUser`:** true once, in the result of the sign-in that created the account
+  (`ShowLoginUI`, `PlayNow`, `Register`, `SocialLogin`, or the `LoggedIn` event), so the game can
+  open character creation directly. When it is false, check the character list as usual: the player
+  may have left before creating a character.
+- **Android and iOS: guest sign-in on the first open, without the login form.** Off by default;
+  your operator turns it on per game (`auto_guest_login`). `ShowLoginUI` then completes with a guest
+  on a device where nobody has signed in yet. Nothing to do in Unity. On that first open,
+  `ShowLoginUI` waits up to 3 s for the server configuration, also when this is off.
+
+### Changed
+- **iOS:** a failed `PlayNow` reports the SDK's error code and message, like the other sign-in calls.
+
+### Fixed
+- **iOS:** the login screen is no longer lost when it is due while a system dialog (tracking or push
+  permission) is open. It opens under the dialog.
+
 ## [1.1.1] - 2026-12-23
 
 Ships the native Android SDK **1.6.2** and iOS SDK **1.6.1**. No C# API changes.

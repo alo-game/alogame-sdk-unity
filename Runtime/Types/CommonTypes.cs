@@ -91,6 +91,13 @@ namespace Alogame.SDK
         public bool EmailVerified;
         public bool PhoneVerified;
         public bool IsPlayNow;
+
+        /// <summary>
+        /// True only in the result of a sign-in that created this account (PlayNow, Register,
+        /// SocialLogin, ShowLoginUI, <c>LoggedIn</c>): open character creation directly. When it is
+        /// false, check the character list as usual; the account may still have no character.
+        /// </summary>
+        public bool IsNewUser;
         public string LoginType;
         public string AccountStatus;
         public int? Gender;
@@ -124,6 +131,7 @@ namespace Alogame.SDK
                 EmailVerified = JsonField.Bool(json, "emailVerified"),
                 PhoneVerified = JsonField.Bool(json, "phoneVerified"),
                 IsPlayNow = JsonField.Bool(json, "isPlayNow"),
+                IsNewUser = JsonField.Bool(json, "isNewUser"),
                 LoginType = JsonField.Str(json, "loginType"),
                 AccountStatus = JsonField.Str(json, "accountStatus"),
                 Gender = JsonField.NullableInt(json, "gender"),
