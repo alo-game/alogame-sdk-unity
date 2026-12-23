@@ -220,15 +220,18 @@ namespace Alogame.SDK
 
         /// <summary>
         /// The session ended outside the game's control — the player logged out or deleted the
-        /// account from the SDK dashboard. Return to your title screen; the SDK shows its login
-        /// screen and raises <see cref="LoggedIn"/> when the player is back. Main thread. Raised
+        /// account from the SDK dashboard, or closed the login screen the SDK opened because the
+        /// session was no longer valid (the password was changed). Return to your title screen; the
+        /// SDK raises <see cref="LoggedIn"/> when the player is back. Can be raised twice in a row:
+        /// at the logout, and when the login screen that follows is closed. Main thread. Raised
         /// only after <see cref="ShowLoginUI"/> has been called once.
         /// </summary>
         public static event System.Action<string> SessionEnded;
 
         /// <summary>
         /// The player logged in through the SDK UI without a pending <see cref="ShowLoginUI"/> call
-        /// — after a logout from the dashboard. Treat it like a fresh login. Main thread.
+        /// — after a logout from the dashboard, or after the session ended during play. It may be
+        /// another account. Treat it like a fresh login. Main thread.
         /// </summary>
         public static event System.Action<AuthUser> LoggedIn;
 

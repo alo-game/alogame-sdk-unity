@@ -517,6 +517,10 @@ public class OEGBridge: NSObject {
         } else if let pending = pending {
             pendingLoginCallbackId = nil
             sendError(callbackId: pending, code: error?.code ?? 400, message: error?.localizedDescription ?? "User cancelled login")
+        } else if type == .close, OEGAuth.shared.currentUser == nil {
+            // The player closed the login screen the SDK opened itself, after the session ended.
+            // Nobody is signed in and no call is waiting: the game has to leave (as on Android).
+            sendEvent("auth.sessionEnded", data: ["message": "Login cancelled"])
         }
     }
 #endif

@@ -2,6 +2,24 @@
 
 All notable changes to this package are documented here.
 
+## [1.1.3] - 2026-12-23
+
+Ships the native Android SDK **1.6.4** and iOS SDK **1.6.4**. No C# API changes.
+
+### Changed
+- **Android and iOS: a password change signs the player out of the game within about a minute**,
+  when it was changed on account.alogame.vn, reset by email, or changed in the game on another
+  device. The SDK opens its login screen over the game. `LoggedIn` is raised when the player signs
+  in, and it may be another account; `SessionEnded` is raised when they close the screen. Subscribe
+  to both.
+- **Android and iOS: the "update info" popup waits until 7 days after the player's first sign-in to
+  the game**, and then also asks guests. It is still turned on or off per game by your operator.
+
+### Fixed
+- **iOS:** when a session is refused, the login screen now opens. Before, the player was signed out
+  with nothing on screen.
+- **iOS:** closing that login screen raises `SessionEnded`, as on Android.
+
 ## [1.1.2] - 2026-12-23
 
 Ships the native Android SDK **1.6.3** and iOS SDK **1.6.3**.

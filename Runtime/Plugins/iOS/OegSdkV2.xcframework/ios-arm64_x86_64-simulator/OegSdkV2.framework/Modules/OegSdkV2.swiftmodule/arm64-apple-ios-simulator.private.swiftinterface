@@ -292,6 +292,7 @@ public struct AuthUser : Swift::Codable, Swift::Equatable, Swift::Sendable {
   public let accountStatus: Swift::String?
   public let loginType: OegSdkV2::LoginType
   public let hasIdPass: Swift::Bool
+  public let infoUpdateDue: Swift::Bool?
   public init(from decoder: any Swift::Decoder) throws
   public var isGuest: Swift::Bool {
     get
@@ -306,7 +307,7 @@ public struct AuthUser : Swift::Codable, Swift::Equatable, Swift::Sendable {
     get
   }
   public static let empty: OegSdkV2::AuthUser
-  public init(userId: Swift::String, username: Swift::String?, displayName: Swift::String?, email: Swift::String?, avatar: Swift::String?, phone: Swift::String?, uuid: Swift::String, token: Swift::String, isPlayNow: Swift::Bool = false, fullname: Swift::String? = nil, birthday: Swift::String? = nil, gender: Swift::Int? = nil, address: Swift::String? = nil, idNo: Swift::String? = nil, idDate: Swift::String? = nil, idAddress: Swift::String? = nil, country: Swift::String? = nil, province: Swift::String? = nil, emailVerified: Swift::Bool? = nil, phoneVerified: Swift::Bool? = nil, accountStatus: Swift::String? = nil, loginType: OegSdkV2::LoginType = .unknown, hasIdPass: Swift::Bool = false)
+  public init(userId: Swift::String, username: Swift::String?, displayName: Swift::String?, email: Swift::String?, avatar: Swift::String?, phone: Swift::String?, uuid: Swift::String, token: Swift::String, isPlayNow: Swift::Bool = false, fullname: Swift::String? = nil, birthday: Swift::String? = nil, gender: Swift::Int? = nil, address: Swift::String? = nil, idNo: Swift::String? = nil, idDate: Swift::String? = nil, idAddress: Swift::String? = nil, country: Swift::String? = nil, province: Swift::String? = nil, emailVerified: Swift::Bool? = nil, phoneVerified: Swift::Bool? = nil, accountStatus: Swift::String? = nil, loginType: OegSdkV2::LoginType = .unknown, hasIdPass: Swift::Bool = false, infoUpdateDue: Swift::Bool? = nil)
   public static func == (a: OegSdkV2::AuthUser, b: OegSdkV2::AuthUser) -> Swift::Bool
   public func encode(to encoder: any Swift::Encoder) throws
 }
