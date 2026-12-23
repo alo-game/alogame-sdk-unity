@@ -182,6 +182,9 @@ public enum OEGError : Swift::Error, Foundation::LocalizedError, Swift::Sendable
   public var errorDescription: Swift::String? {
     get
   }
+  public var technicalDescription: Swift::String {
+    get
+  }
   public var errorCode: Swift::Int {
     get
   }
@@ -723,6 +726,9 @@ public struct SdkConfig : Swift::Codable {
   public var loginVisibilityTK: Swift::Bool {
     get
   }
+  public var purchaseAutoRecovery: Swift::Bool {
+    get
+  }
   public var resolvedUiTheme: OegSdkV2::OEGUiTheme {
     get
   }
@@ -937,6 +943,9 @@ public enum PaymentError : Swift::Error, Foundation::LocalizedError {
   case notInitialized
   case verificationFailed(Swift::String)
   public var errorDescription: Swift::String? {
+    get
+  }
+  public var technicalDescription: Swift::String {
     get
   }
 }

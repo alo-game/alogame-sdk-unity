@@ -2,6 +2,29 @@
 
 All notable changes to this package are documented here.
 
+## [1.1.1] - 2026-12-23
+
+Ships the native Android SDK **1.6.2** and iOS SDK **1.6.1**. No C# API changes.
+
+### Fixed — Android purchase recovery
+- **A paid purchase the SDK never got the result of is now delivered.** When the process died while
+  the Google Play sheet was open, recovery ran at login, before the game had set a role, and the
+  server refused it at every login until Google refunded the player after 3 days. Recovery now uses
+  the server and role recorded with the purchase, else the role set by `AlogameAuth.SetGameRole`,
+  and waits until there is one. It runs again when the role is set. **Call `SetGameRole` as soon as
+  the player picks a character.**
+- A purchase the server had already credited is now consumed, so the player can buy that item again.
+- A purchase made by another Alo ID on the same device is left alone.
+
+### Added
+- **Android and iOS:** a game that uses the SDK for login only can have the automatic purchase
+  recovery turned off by its operator (`purchase_auto_recovery` = `false`). On by default. Nothing
+  to do in Unity.
+
+### Changed
+- **Android and iOS:** error messages shown to players are friendly and in the SDK's language. HTTP
+  codes, server exceptions and raw responses go to the log only.
+
 ## [1.1.0] - 2026-12-08
 
 Ships the native Android SDK **1.6.0** and iOS SDK **1.6.0**. No C# API changes.
